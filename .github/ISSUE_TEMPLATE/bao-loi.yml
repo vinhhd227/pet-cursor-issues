@@ -1,0 +1,50 @@
+name: Báo lỗi
+description: App chạy sai, bị treo, hiện sai chỗ, hoặc không làm điều nó phải làm.
+title: "[Lỗi] "
+labels: ["lỗi"]
+body:
+  - type: markdown
+    attributes:
+      value: Cảm ơn bạn đã báo lỗi. Đừng dán mã kích hoạt vào đây, issue này ai cũng đọc được.
+  - type: textarea
+    id: chuyen-gi
+    attributes:
+      label: Chuyện gì đã xảy ra?
+      description: Bạn đang làm gì, mong thấy gì, và thực tế thấy gì.
+    validations:
+      required: true
+  - type: textarea
+    id: lap-lai
+    attributes:
+      label: Làm sao để gặp lại lỗi này?
+      placeholder: |
+        1. Bật "Thay con trỏ"
+        2. Ném cuộn len vào góc dưới phải
+        3. ...
+  - type: dropdown
+    id: he-dieu-hanh
+    attributes:
+      label: Hệ điều hành
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (máy Apple Silicon)
+        - macOS (máy Intel)
+    validations:
+      required: true
+  - type: input
+    id: phien-ban
+    attributes:
+      label: Phiên bản app
+      description: Số trong tên tệp bạn tải về, ví dụ 0.1.0.
+  - type: input
+    id: man-hinh
+    attributes:
+      label: Màn hình
+      description: Mấy màn hình, tỉ lệ phóng bao nhiêu phần trăm. Cần cho lỗi về vị trí và kích cỡ.
+      placeholder: 2 màn hình, màn chính 150%
+  - type: textarea
+    id: hinh
+    attributes:
+      label: Ảnh chụp hoặc đoạn quay màn hình
+      description: Kéo thả tệp vào đây.

@@ -1,0 +1,16 @@
+name: Góp ý
+description: Một tính năng, một con vật, một trò mới bạn muốn có.
+title: "[Góp ý] "
+labels: ["góp ý"]
+body:
+  - type: textarea
+    id: y-tuong
+    attributes:
+      label: Bạn muốn có gì?
+    validations:
+      required: true
+  - type: textarea
+    id: vi-sao
+    attributes:
+      label: Nó giúp gì cho bạn?
+      description: Biết lý do thì dễ chọn cách làm hợp hơn.
