@@ -144,4 +144,4 @@ La aplicación es gratis, pero no es de código abierto. Se prohíbe copiarla pa
 
 ---
 
-Este repositorio sirve para descargar la aplicación, informar de errores y proponer ideas. El código fuente no está aquí.<br>Made by [@vinhhd](https://github.com/vinhhd227) and Clawd
+Este repositorio sirve para descargar la aplicación, informar de errores y proponer ideas. El código fuente no está aquí.<br>Made by [@vinhhd227](https://github.com/vinhhd227) and Clawd

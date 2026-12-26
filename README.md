@@ -144,4 +144,4 @@ App miễn phí nhưng không phải mã nguồn mở. Nghiêm cấm sao chép �
 
 ---
 
-Repo này là nơi tải app, báo lỗi và góp ý. Mã nguồn của app không nằm ở đây.<br>Made by [@vinhhd](https://github.com/vinhhd227) and Clawd
+Repo này là nơi tải app, báo lỗi và góp ý. Mã nguồn của app không nằm ở đây.<br>Made by [@vinhhd227](https://github.com/vinhhd227) and Clawd

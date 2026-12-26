@@ -144,4 +144,4 @@ Pet Cursor は、私が一人で作っています。仕事中、ポインター
 
 ---
 
-このリポジトリは、アプリのダウンロード、不具合の報告、提案のための場所です。ソースコードはありません。<br>Made by [@vinhhd](https://github.com/vinhhd227) and Clawd
+このリポジトリは、アプリのダウンロード、不具合の報告、提案のための場所です。ソースコードはありません。<br>Made by [@vinhhd227](https://github.com/vinhhd227) and Clawd
