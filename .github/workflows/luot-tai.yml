@@ -1,0 +1,22 @@
+# Mỗi ngày đếm lượt tải app một lần cho huy hiệu trong README. Chi tiết: .github/dem-luot-tai.sh
+name: Lượt tải
+
+on:
+  schedule:
+    - cron: "23 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: luot-tai
+
+jobs:
+  dem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash .github/dem-luot-tai.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
