@@ -1,116 +1,103 @@
+<div align="center">
+
 <img src="docs/logo.png" width="128" alt="Logo Pet Cursor: con mèo đen hình mũi tên chuột">
 
 # Pet Cursor
 
-Một con vật nhỏ sống trên màn hình và chạy theo con trỏ chuột của bạn. Có mèo, chó và capybara, mỗi loài một tính nết. Chạy
-trên macOS và Windows.
+Con vật nhỏ sống trên màn hình và chạy theo con trỏ chuột của bạn.<br>Có mèo, chó và capybara, mỗi loài một tính nết.
 
-![Mèo chạy theo con trỏ, được vuốt ve rồi đuổi cuộn len](docs/demo-cat.gif)
+**Tiếng Việt** · [English](docs/README.en.md) · [简体中文](docs/README.zh-CN.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Español](docs/README.es.md)
 
-**[Tải bản mới nhất](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · đang miễn phí toàn bộ tới hết ngày
-31/01/2027 · [English](#english)
+**[Tải bản mới nhất](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
-Repo này là nơi tải app, báo lỗi và góp ý. Mã nguồn của app không nằm ở đây.
+Mọi con vật đều miễn phí tới hết ngày 31/01/2027.
+
+<img src="docs/demo-cat.gif" alt="Mèo chạy theo con trỏ, được vuốt ve rồi đuổi cuộn len">
+
+</div>
 
 ## Nó làm gì
 
-- **Chạy theo chuột:** đi, lon ton, chạy hoặc phóng hết sức tuỳ bạn rê nhanh hay chậm. Dừng chuột thì nó ngồi xuống, để yên lâu
-  thì ngủ.
-- **Phản ứng với bạn:** bấm chuột thì giơ chân, cuộn thì lăn tròn, lắc chuột nhẹ thì được vuốt ve, lắc mạnh thì chóng mặt ngã
-  lăn ra, đổi âm lượng thì kêu.
-- **Thay con trỏ:** có thể ẩn mũi tên, để con vật làm con trỏ và bấm bằng chân trước.
-- **Không làm phiền:** tự để yên khi bạn đang gõ phím.
+Bạn cứ dùng chuột như thường. Con vật tự chạy theo và đáp lại từng việc bạn làm.
 
-Mỗi loài chơi một kiểu. Mèo rình rồi vồ cuộn len. Chó thì ngoạm bóng mang về tận chỗ con trỏ:
+| Bạn làm | Nó làm |
+|---|---|
+| Rê chuột | Đi, lon ton, chạy hoặc phóng hết sức, tuỳ bạn rê nhanh hay chậm |
+| Bấm chuột | Giơ chân trước |
+| Cuộn | Cuộn tròn người lại mà lăn |
+| Lắc chuột nhẹ | Đứng lại tận hưởng như đang được vuốt ve |
+| Lắc chuột mạnh | Chóng mặt, ngã ngửa ra |
+| Đổi âm lượng | Kêu lên một tiếng |
+| Để yên chuột | Ngồi xuống nghỉ, lâu hơn nữa thì ngủ |
 
-![Chó ngoạm bóng mang về](docs/demo-dog.gif)
+Bạn cũng có thể ẩn hẳn mũi tên và để con vật làm con trỏ, bấm bằng chân trước. Khi bạn đang gõ phím thì nó không bày trò.
 
-Capybara chẳng vội gì. Được vuốt thì đổ kềnh ra phơi bụng, để yên một lúc thì đi ngâm suối nước nóng, đội quả quýt lên đầu:
+## Mỗi loài một nết
 
-![Capybara phơi bụng rồi đi tắm suối](docs/demo-capybara.gif)
+**Mèo** rình cuộn len, lắc mông lấy đà rồi vồ. Được vuốt thì gừ gừ.
+
+**Chó** ngoạm quả bóng bạn ném, mang về tận chỗ con trỏ rồi rủ ném tiếp.
+
+<img src="docs/demo-dog.gif" alt="Chó ngoạm bóng mang về">
+
+**Capybara** chẳng vội gì. Được vuốt thì đổ kềnh ra phơi bụng, để yên một lúc thì đi ngâm suối nước nóng, đội quả quýt trên đầu.
+
+<img src="docs/demo-capybara.gif" alt="Capybara phơi bụng rồi đi tắm suối">
 
 ## Hai mươi con để chọn
 
+Chín loại mèo, bảy loại chó và bốn loại capybara.
+
 <img src="docs/pets.png" alt="Chín loại mèo, bảy loại chó và bốn loại capybara" width="720">
 
-Con nào cũng đặt tên được, thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu cho từng mắt.
-
-## Cài đặt
-
-Mọi thứ chỉnh trong một cửa sổ, theo giao diện sáng hoặc tối của máy: loài và loại, tên, màu viền, cỡ, mức bám theo chuột, đồ
-chơi, âm thanh.
-
-<img src="docs/settings.png" alt="Cửa sổ cài đặt ở giao diện sáng và tối" width="640">
-
-App không có cửa sổ chính. Biểu tượng của nó là hình đầu con vật, nằm ở thanh menu (macOS) hoặc khay hệ thống cạnh đồng hồ
-(Windows). Bấm vào đó rồi chọn "Cài đặt…".
+Con nào cũng đặt tên được, thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu riêng cho từng mắt.
 
 ## Tải về
-
-Bản mới nhất nằm ở trang [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest).
 
 | Hệ điều hành | Tệp | Yêu cầu |
 |---|---|---|
 | macOS | `pet-cursor-<phiên bản>-macos.zip` | macOS 11 trở lên, máy Apple Silicon hoặc Intel |
 | Windows | `pet-cursor-<phiên bản>-windows.exe` | Windows 10 hoặc 11, 64 bit |
 
-**Đang miễn phí toàn bộ tới hết ngày 31/01/2027.** Trong thời gian này mọi loại con vật đều mở, không cần mã kích hoạt.
+Cả hai tệp nằm ở trang [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). App chưa có chữ ký của nhà phát hành, nên lần mở đầu hệ điều hành sẽ cảnh báo. Bạn chỉ phải cho phép một lần, theo các bước dưới đây.
 
 ### macOS
 
 1. Giải nén tệp zip, kéo `Pet Cursor.app` vào thư mục Ứng dụng.
-2. Mở app. Lần đầu macOS sẽ chặn vì app chưa được Apple công chứng.
-3. Vào Cài đặt hệ thống, mục Quyền riêng tư & Bảo mật, kéo xuống dưới rồi bấm "Vẫn mở" cạnh dòng nhắc tới Pet Cursor.
-
-Trên macOS cũ hơn, bấm chuột phải vào app rồi chọn Mở cũng được.
+2. Mở app. macOS sẽ chặn lại, bạn đóng thông báo đó đi.
+3. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới rồi bấm **Vẫn mở** cạnh dòng nhắc tới Pet Cursor.
 
 ### Windows
 
 1. Chạy tệp `.exe`. Không cần cài đặt gì thêm.
-2. Nếu Windows hiện "Windows protected your PC", bấm "More info" rồi "Run anyway". Thông báo này hiện ra vì tệp chưa có chữ ký
-   của nhà phát hành.
+2. Nếu hiện "Windows protected your PC", bấm **More info** rồi **Run anyway**.
 
-### Cập nhật
+## Cài đặt
 
-Từ bản 0.2.2, app tự cập nhật: mỗi ngày nó hỏi trang này một lần, có bản mới thì tải về, kiểm chữ ký của tác giả rồi tự cài.
-Bản mới có hiệu lực từ lần mở app sau. Ai đang dùng bản 0.2.1 thì tải tay một lần cuối.
+App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống cạnh đồng hồ (Windows), rồi chọn **Cài đặt…**. Trong đó bạn đổi được loài, tên, cỡ, màu viền, mức bám theo chuột, đồ chơi và âm thanh. Muốn nó tự chạy khi mở máy thì bật **Mở cùng máy tính**.
 
-Muốn app tự chạy mỗi khi mở máy thì bật "Mở cùng máy tính" trong cài đặt.
+<img src="docs/settings.png" alt="Cửa sổ cài đặt ở giao diện sáng và tối" width="640">
+
+## Cập nhật
+
+Từ bản 0.2.2, app tự cập nhật. Mỗi ngày nó hỏi trang này một lần, có bản mới thì tải về, kiểm chữ ký của tác giả rồi mới cài. Bản mới có hiệu lực từ lần mở app sau. Không thích thì tắt **Tự cập nhật** trong cài đặt. Ai đang dùng bản 0.2.1 thì tải tay một lần cuối.
 
 ## Quyền riêng tư
 
-App không thu thập và không gửi đi bất cứ thứ gì về bạn hay máy của bạn. Việc duy nhất nó làm trên mạng là hỏi GitHub xem có bản
-mới, và tải bản đó về. Tắt "Tự cập nhật" trong cài đặt là nó không gọi mạng nữa.
+App không thu thập và không gửi đi thông tin nào về bạn hay máy của bạn. Nó không đọc phím bạn gõ, chỉ biết lần gõ gần nhất cách đây bao lâu. Nó chỉ gọi mạng để hỏi GitHub xem có bản mới và tải bản đó về. Tắt **Tự cập nhật** thì nó không gọi mạng nữa.
 
-## Báo lỗi hoặc góp ý
+## Báo lỗi và góp ý
 
-Bấm nút **Báo lỗi** trong cửa sổ cài đặt của app, hoặc mở thẳng
-[một issue mới](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
+Bấm nút **Báo lỗi** trong cửa sổ cài đặt, hoặc [mở một issue mới](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). Để lỗi được sửa nhanh, bạn ghi giúp:
 
-Để lỗi được sửa nhanh, nhờ bạn ghi:
-
-- Phiên bản app, xem trên thanh tiêu đề cửa sổ cài đặt (ví dụ "Pet Cursor 0.2.2").
-- Hệ điều hành và phiên bản (ví dụ Windows 11, macOS 15).
-- Bạn đang làm gì thì lỗi xảy ra, và nó có lặp lại được không.
-- Bạn dùng mấy màn hình, tỉ lệ phóng bao nhiêu phần trăm (với lỗi về vị trí, kích cỡ).
+- Phiên bản app, xem trên thanh tiêu đề cửa sổ cài đặt, ví dụ "Pet Cursor 0.2.2".
+- Hệ điều hành và phiên bản, ví dụ Windows 11 hay macOS 15.
+- Bạn đang làm gì thì gặp lỗi, và lỗi có lặp lại không.
+- Số màn hình và tỉ lệ phóng, nếu lỗi về vị trí hay kích cỡ.
 - Ảnh chụp hoặc đoạn quay màn hình, nếu có.
 
-Đừng dán mã kích hoạt của bạn vào issue: issue ở đây ai cũng đọc được.
+Đừng dán mã kích hoạt vào issue, vì ai cũng đọc được.
 
-## English
+---
 
-Pet Cursor is a small pet that lives on your screen and follows your mouse pointer, on macOS and Windows. Pick from nine
-cats, seven dogs and four capybaras. It walks, trots or sprints after the pointer, lifts a paw when you click, purrs when you
-wiggle the mouse, and gets dizzy if you shake it hard. Cats stalk a ball of yarn, dogs fetch, and capybaras take a hot bath.
-
-- **Download:** get the latest build from [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). Every
-  pet is free until 31 January 2027.
-- **First launch:** the app is not signed by a publisher yet. On macOS, open it once, then allow it under System Settings,
-  Privacy & Security. On Windows, choose "More info", then "Run anyway".
-- **Where it lives:** there is no main window. Click the pet's face in the menu bar (macOS) or the system tray (Windows) and
-  open "Cài đặt…" (Settings). The interface is in Vietnamese for now.
-- **Updates and privacy:** from 0.2.2 the app updates itself, checking this page once a day and installing only builds signed
-  by the author. That check is the only network request it makes, and you can turn it off. It collects nothing.
-- **Bugs and ideas:** open [an issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). English is welcome.
-
-This repository hosts downloads and issues only. The source code is not here.
+Repo này là nơi tải app, báo lỗi và góp ý. Mã nguồn của app không nằm ở đây.<br>Pet Cursor do [@vinhhd227](https://github.com/vinhhd227) viết và vẽ.
