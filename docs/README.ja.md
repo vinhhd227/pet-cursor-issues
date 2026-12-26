@@ -10,6 +10,8 @@
 
 **[最新版をダウンロード](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
+[![ダウンロード数](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%95%B0)](https://github.com/vinhhd227/pet-cursor-issues/releases)
+
 完全無料。気に入ったら、お気持ちで応援を。
 
 <img src="demo-cat.gif" alt="猫がポインターを追いかけ、なでられ、毛糸玉を追う">

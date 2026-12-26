@@ -10,6 +10,8 @@
 
 **[최신 버전 다운로드](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
+[![다운로드](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)](https://github.com/vinhhd227/pet-cursor-issues/releases)
+
 완전 무료입니다. 마음에 들면 자유롭게 후원해 주세요.
 
 <img src="demo-cat.gif" alt="고양이가 포인터를 따라가고, 쓰다듬을 받고, 털실 뭉치를 쫓는 모습">

@@ -10,6 +10,8 @@ Una pequeña mascota que vive en tu pantalla y persigue el puntero del ratón.<b
 
 **[Descargar la última versión](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
+[![descargas](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=descargas)](https://github.com/vinhhd227/pet-cursor-issues/releases)
+
 Totalmente gratis. Si te gusta, puedes apoyarla.
 
 <img src="demo-cat.gif" alt="Un gato sigue el puntero, recibe caricias y persigue un ovillo de lana">
