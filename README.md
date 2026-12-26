@@ -1,3 +1,5 @@
+<img src="docs/logo.png" width="128" alt="Logo Pet Cursor: con mèo đen hình mũi tên chuột">
+
 # Pet Cursor
 
 Một con vật nhỏ sống trên màn hình và chạy theo con trỏ chuột của bạn. Có mèo, chó và capybara, mỗi loài một tính nết. Chạy
