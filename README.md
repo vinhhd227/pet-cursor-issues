@@ -136,7 +136,7 @@ Cảm ơn bạn đã cho chúng một chỗ trên màn hình.
 
 ## Ủng hộ
 
-Mọi con vật và mọi tính năng đều miễn phí, không cần mã hay license. Nếu Pet Cursor làm bạn vui, mời tác giả một ly cà phê: bấm **♥ Ủng hộ** trong cửa sổ cài đặt rồi quét mã bằng MoMo hoặc app ngân hàng. Bao nhiêu cũng quý, 10.000 đ cũng được. Ở nước ngoài thì ủng hộ qua [Ko-fi](https://ko-fi.com/vinhhd227).
+Mọi con vật và mọi tính năng đều miễn phí, không cần mã hay license. Nếu Pet Cursor làm bạn vui, mời tác giả một ly cà phê: bấm **♥ Ủng hộ** trong cửa sổ cài đặt rồi quét mã bằng MoMo hoặc app ngân hàng. Ở nước ngoài thì ủng hộ qua [Ko-fi](https://ko-fi.com/vinhhd227).
 
 ## Điều khoản
 
