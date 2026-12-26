@@ -61,6 +61,28 @@ Give any of them a name, and a name tag appears above its head when it stands st
 
 Both files are on the [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) page. The app is not signed by a registered publisher yet, so your system will warn you the first time you open it. You only need to allow it once, as described below.
 
+### Download safely
+
+Several unrelated apps are also called Pet Cursor. The one made by [@vinhhd227](https://github.com/vinhhd227) is only released on [this Releases page](https://github.com/vinhhd227/pet-cursor-issues/releases). If you got the file anywhere else, delete it and download it again here.
+
+To make sure the file has not been changed, compute its SHA-256 hash and compare it with the one in that version's notes on the Releases page. The two must match, ignoring upper and lower case.
+
+Windows, in PowerShell, from the folder that holds the file:
+
+```powershell
+(Get-FileHash .\pet-cursor-*-windows.exe).Hash
+```
+
+macOS, in Terminal, from the folder that holds the file:
+
+```sh
+shasum -a 256 pet-cursor-*-macos.zip
+```
+
+If they differ, do not open the file, and [let me know](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
+
+Pet Cursor is free. If you scan the support code in the app, the recipient must be **HOANG DONG VINH**. The only Ko-fi page is [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227). If you see any other name, do not send money.
+
 ### macOS
 
 1. Unzip the file and drag `Pet Cursor.app` into your Applications folder.

@@ -61,6 +61,28 @@
 
 どちらのファイルも [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) ページにあります。アプリにはまだ発行元の署名がないため、初めて開くときに OS の警告が出ます。次の手順で一度許可すれば、あとは普通に開けます。
 
+### 安全にダウンロードするには
+
+Pet Cursor という名前の無関係なアプリがほかにもあります。[@vinhhd227](https://github.com/vinhhd227) が作ったものは、[この Releases ページ](https://github.com/vinhhd227/pet-cursor-issues/releases)だけで公開しています。別の場所で入手したファイルは削除し、ここからダウンロードし直してください。
+
+ファイルが改ざんされていないか確かめるには、SHA-256 の値を計算し、Releases ページにあるそのバージョンの説明の値と比べます。大文字と小文字の違いを除いて、一致していなければなりません。
+
+Windows：ファイルのあるフォルダーで PowerShell を開きます。
+
+```powershell
+(Get-FileHash .\pet-cursor-*-windows.exe).Hash
+```
+
+macOS：ファイルのあるフォルダでターミナルを開きます。
+
+```sh
+shasum -a 256 pet-cursor-*-macos.zip
+```
+
+値が違う場合はファイルを開かず、[お知らせください](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。
+
+Pet Cursor は無料です。アプリ内の応援用コードを読み取ったとき、受取人は必ず **HOANG DONG VINH** と表示されます。Ko-fi のページは [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227) だけです。別の名前が表示されたら、送金しないでください。
+
 ### macOS
 
 1. zip ファイルを展開し、`Pet Cursor.app` を「アプリケーション」フォルダへドラッグします。

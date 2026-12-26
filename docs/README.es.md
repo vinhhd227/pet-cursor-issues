@@ -61,6 +61,28 @@ Puedes ponerle nombre a cualquiera: la etiqueta aparece sobre su cabeza cuando s
 
 Ambos archivos están en la página de [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). La aplicación todavía no lleva la firma de un editor registrado, así que el sistema te avisará la primera vez que la abras. Solo tienes que permitirla una vez, con estos pasos.
 
+### Descarga segura
+
+Hay otras aplicaciones llamadas Pet Cursor que no tienen relación con esta. La de [@vinhhd227](https://github.com/vinhhd227) solo se publica en [esta página de Releases](https://github.com/vinhhd227/pet-cursor-issues/releases). Si conseguiste el archivo en otro sitio, bórralo y vuelve a descargarlo aquí.
+
+Para comprobar que nadie ha modificado el archivo, calcula su SHA-256 y compáralo con el que aparece en las notas de esa versión, en la página de Releases. Deben coincidir, sin distinguir mayúsculas de minúsculas.
+
+Windows, en PowerShell, desde la carpeta del archivo:
+
+```powershell
+(Get-FileHash .\pet-cursor-*-windows.exe).Hash
+```
+
+macOS, en Terminal, desde la carpeta del archivo:
+
+```sh
+shasum -a 256 pet-cursor-*-macos.zip
+```
+
+Si no coinciden, no abras el archivo y [avísame](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
+
+Pet Cursor es gratis. Si escaneas el código de apoyo de la aplicación, el destinatario debe ser **HOANG DONG VINH**. La única página de Ko-fi es [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227). Si ves otro nombre, no envíes dinero.
+
 ### macOS
 
 1. Descomprime el archivo zip y arrastra `Pet Cursor.app` a la carpeta Aplicaciones.

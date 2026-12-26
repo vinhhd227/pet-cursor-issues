@@ -61,6 +61,28 @@ Con nào cũng đặt tên được, thẻ tên hiện trên đầu khi nó đ�
 
 Cả hai tệp nằm ở trang [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). App chưa có chữ ký của nhà phát hành, nên lần mở đầu hệ điều hành sẽ cảnh báo. Bạn chỉ phải cho phép một lần, theo các bước dưới đây.
 
+### Tải an toàn
+
+Có nhiều app khác cũng tên Pet Cursor. Bản do [@vinhhd227](https://github.com/vinhhd227) làm chỉ phát hành ở [trang Releases này](https://github.com/vinhhd227/pet-cursor-issues/releases). Nếu bạn nhận tệp từ nơi khác, hãy xoá đi và tải lại ở đây.
+
+Muốn chắc tệp không bị sửa, bạn tính mã SHA-256 của nó rồi so với mã ghi trong ghi chú của bản đó ở trang Releases. Hai mã phải giống nhau, không kể chữ hoa hay chữ thường.
+
+Windows, mở PowerShell trong thư mục chứa tệp:
+
+```powershell
+(Get-FileHash .\pet-cursor-*-windows.exe).Hash
+```
+
+macOS, mở Terminal trong thư mục chứa tệp:
+
+```sh
+shasum -a 256 pet-cursor-*-macos.zip
+```
+
+Mã khác nhau thì đừng mở tệp, và [báo cho tôi](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
+
+Pet Cursor miễn phí. Nếu bạn quét mã ủng hộ trong app, tên người nhận phải là **HOANG DONG VINH**. Trang Ko-fi duy nhất là [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227). Thấy tên khác thì đừng chuyển tiền.
+
 ### macOS
 
 1. Giải nén tệp zip, kéo `Pet Cursor.app` vào thư mục Ứng dụng.
