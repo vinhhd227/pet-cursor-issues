@@ -10,7 +10,7 @@ A tiny pet that lives on your screen and chases your mouse pointer.<br>Cats, dog
 
 **[Download the latest version](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
-Every pet is free through 31 January 2027.
+Completely free. Support it if you like.
 
 <img src="demo-cat.gif" alt="A cat follows the pointer, gets petted, then chases a ball of yarn">
 
@@ -48,9 +48,9 @@ You can also hide the arrow and let the pet be the pointer, clicking with its fr
 
 Nine cats, seven dogs and four capybaras.
 
-<img src="pets.png" alt="Nine cats, seven dogs and four capybaras" width="720">
+<img src="pets-en.png" alt="Nine cats, seven dogs and four capybaras" width="720">
 
-Give any of them a name, and a name tag appears above its head when it stands still. For cats, you can even pick a colour for each eye.
+You can name any of them. Turn on **Show name** and a name tag appears above its head now and then while it stands still. For cats, you can even pick a colour for each eye.
 
 ## Download
 
@@ -96,47 +96,51 @@ Pet Cursor is free. If you scan the support code in the app, the recipient must 
 
 ## Settings
 
-There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray by the clock (Windows), then choose **Cài đặt…** (Settings). There you can change the species, name, size, outline colour, how closely it follows the mouse, its toys and its sounds.
+There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray by the clock (Windows), then choose **Settings…**. The **Pet** tab has the species, name, size, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
 
-<img src="settings.png" alt="The settings window in light and dark mode" width="640">
+The app speaks Vietnamese, English, Simplified Chinese, Japanese, Korean and Spanish. The first time you open it, it follows your system language.
 
-The app is in Vietnamese for now. Here is what the main labels mean:
-
-| In the app | Meaning |
-|---|---|
-| Loài | Species |
-| Tên | Name |
-| Viền | Outline |
-| Cỡ | Size |
-| Đuổi theo chuột | How closely it follows (relaxed to close) |
-| Mắt trái, Mắt phải | Left eye, right eye |
-| Thay con trỏ | Pet replaces the pointer |
-| Cuộn len | Ball of yarn (for dogs: Quả bóng, ball) |
-| Âm thanh | Sound |
-| Mở cùng máy tính | Start with the computer |
-| Tự cập nhật | Automatic updates |
-| Báo lỗi | Report a bug |
-| Thoát Pet Cursor | Quit Pet Cursor |
+<img src="settings-en.png" alt="The settings window in light and dark mode" width="640">
 
 ## Updates
 
-From version 0.2.2 the app keeps itself up to date. Once a day it checks this page, downloads any new version, and installs it only after verifying the author's signature. The new version takes effect the next time you open the app. To opt out, turn off **Tự cập nhật** in the settings. If you are still on 0.2.1, you need to download the new version by hand one last time.
+The app does not update by itself. To get a new version, open the settings, go to the **App** tab and click **Update** next to the version number. The app downloads the new version from this page and installs it only after verifying the author's signature. Reopen the app to start using it.
+
+Version 0.2.2 is the exception: it still updates on its own. If you are on 0.2.1, you need to download the new version by hand one last time.
 
 ## Privacy
 
-The app collects nothing and sends nothing about you or your computer. It never reads what you type, only how long ago you last pressed a key. It goes online only to ask GitHub whether there is a new version and to download it. Turn off **Tự cập nhật** and it stops going online at all.
+The app collects nothing and sends nothing about you or your computer. It never reads what you type, only how long ago you last pressed a key. It goes online only when you click **Update**, to ask GitHub whether there is a new version and to download it.
 
 ## Bugs and ideas
 
-Click **Báo lỗi** in the settings window, or [open an issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). The forms are in Vietnamese, but you are welcome to write in English. It helps to include:
+Click **Report bug** in the settings window, or [open an issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). The forms are in Vietnamese, but you are welcome to write in English. It helps to include:
 
-- The app version, shown in the title bar of the settings window, such as "Pet Cursor 0.2.2".
+- The app version, shown in the title bar of the settings window, such as "Pet Cursor 0.3.0".
 - Your system and its version, such as Windows 11 or macOS 15.
 - What you were doing when it happened, and whether it happens again.
 - How many screens you use and their scaling, if something is in the wrong place or the wrong size.
 - A screenshot or screen recording, if you have one.
 
-Please do not paste an activation code into an issue. Anyone can read it.
+## A note from the author
+
+I make Pet Cursor on my own, simply because I like having a small animal pottering around my pointer while I work.
+
+**Why is it closed source?** I am not hiding how the app works. What worries me is someone copying it, slipping in malicious code, and passing it around under the same name. This app runs on your computer all day, so I want there to be exactly one place you need to trust: this page.
+
+**Why does your system warn you the first time?** A signing certificate costs money every year, and the app is free, so I have not bought one yet. In its place, every update carries my own signature, and the app installs an update only when that signature is right.
+
+**If the day comes when I can no longer maintain it,** I promise to open the source code, so that anyone who still loves these animals can go on looking after them.
+
+Thank you for giving them a spot on your screen.
+
+## Support
+
+Every pet and every feature is free, with no code or licence needed. If Pet Cursor makes you smile, you can [buy the author a coffee on Ko-fi](https://ko-fi.com/vinhhd227). In Vietnam, click **♥ Support** in the settings window and scan the code with MoMo or any banking app.
+
+## Terms
+
+The app is free, but it is not open source. Copying it for distribution, modifying it, reverse engineering it, inserting malicious code, or reusing its artwork elsewhere is prohibited. To share it, send your friends a link to this page. See the full [terms of use](../LICENSE.md).
 
 ---
 

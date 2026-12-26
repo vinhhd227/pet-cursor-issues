@@ -10,7 +10,7 @@ Una pequeña mascota que vive en tu pantalla y persigue el puntero del ratón.<b
 
 **[Descargar la última versión](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
-Todas las mascotas son gratis hasta el 31 de enero de 2027 inclusive.
+Totalmente gratis. Si te gusta, puedes apoyarla.
 
 <img src="demo-cat.gif" alt="Un gato sigue el puntero, recibe caricias y persigue un ovillo de lana">
 
@@ -48,9 +48,9 @@ También puedes ocultar la flecha y dejar que la mascota sea el puntero: hará c
 
 Nueve gatos, siete perros y cuatro capibaras.
 
-<img src="pets.png" alt="Nueve gatos, siete perros y cuatro capibaras" width="720">
+<img src="pets-es.png" alt="Nueve gatos, siete perros y cuatro capibaras" width="720">
 
-Puedes ponerle nombre a cualquiera: la etiqueta aparece sobre su cabeza cuando se queda quieta. En los gatos, incluso puedes elegir el color de cada ojo.
+Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en cuando aparece una etiqueta sobre su cabeza mientras está quieta. En los gatos, incluso puedes elegir el color de cada ojo.
 
 ## Descarga
 
@@ -96,47 +96,51 @@ Pet Cursor es gratis. Si escaneas el código de apoyo de la aplicación, el dest
 
 ## Ajustes
 
-No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema junto al reloj (Windows), y elige **Cài đặt…** (Ajustes). Allí puedes cambiar la especie, el nombre, el tamaño, el color del borde, lo cerca que sigue al ratón, los juguetes y los sonidos.
+No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema junto al reloj (Windows), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
 
-<img src="settings.png" alt="La ventana de ajustes en modo claro y oscuro" width="640">
+La aplicación está en vietnamita, inglés, chino simplificado, japonés, coreano y español. La primera vez que la abres, usa el idioma de tu sistema.
 
-Por ahora la aplicación solo está en vietnamita. Esto significan las opciones principales:
-
-| En la aplicación | Significado |
-|---|---|
-| Loài | Especie |
-| Tên | Nombre |
-| Viền | Borde |
-| Cỡ | Tamaño |
-| Đuổi theo chuột | Cómo sigue al ratón (de relajado a pegado) |
-| Mắt trái, Mắt phải | Ojo izquierdo, ojo derecho |
-| Thay con trỏ | La mascota sustituye al puntero |
-| Cuộn len | Ovillo de lana (en los perros: Quả bóng, pelota) |
-| Âm thanh | Sonido |
-| Mở cùng máy tính | Abrir al iniciar el ordenador |
-| Tự cập nhật | Actualización automática |
-| Báo lỗi | Informar de un error |
-| Thoát Pet Cursor | Salir de Pet Cursor |
+<img src="settings-es.png" alt="La ventana de ajustes en modo claro y oscuro" width="640">
 
 ## Actualizaciones
 
-Desde la versión 0.2.2, la aplicación se actualiza sola. Una vez al día consulta esta página, descarga la nueva versión si la hay y la instala solo tras comprobar la firma del autor. La nueva versión empieza a funcionar la próxima vez que abras la aplicación. Si no lo quieres, desactiva **Tự cập nhật** en los ajustes. Si aún usas la 0.2.1, tendrás que descargar la nueva a mano una última vez.
+La aplicación no se actualiza sola. Para tener una versión nueva, abre los ajustes, ve a la pestaña **Aplicación** y haz clic en **Actualizar**, junto al número de versión. La aplicación descarga la nueva versión de esta página y la instala solo tras comprobar la firma del autor. Vuelve a abrirla para empezar a usarla.
+
+La versión 0.2.2 es la excepción: todavía se actualiza sola. Si aún usas la 0.2.1, tendrás que descargar la nueva a mano una última vez.
 
 ## Privacidad
 
-La aplicación no recopila ni envía ningún dato sobre ti o tu ordenador. No lee lo que escribes; solo sabe cuánto hace que pulsaste una tecla por última vez. Se conecta a internet únicamente para preguntar a GitHub si hay una versión nueva y descargarla. Si desactivas **Tự cập nhật**, deja de conectarse por completo.
+La aplicación no recopila ni envía ningún dato sobre ti o tu ordenador. No lee lo que escribes; solo sabe cuánto hace que pulsaste una tecla por última vez. Se conecta a internet únicamente cuando haces clic en **Actualizar**, para preguntar a GitHub si hay una versión nueva y descargarla.
 
 ## Errores e ideas
 
-Haz clic en **Báo lỗi** en la ventana de ajustes o [abre un issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). Los formularios están en vietnamita, pero puedes escribir en español o en inglés. Ayuda mucho que incluyas:
+Haz clic en **Informar** en la ventana de ajustes o [abre un issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). Los formularios están en vietnamita, pero puedes escribir en español o en inglés. Ayuda mucho que incluyas:
 
-- La versión de la aplicación, que aparece en la barra de título de los ajustes, por ejemplo «Pet Cursor 0.2.2».
+- La versión de la aplicación, que aparece en la barra de título de los ajustes, por ejemplo «Pet Cursor 0.3.0».
 - Tu sistema y su versión, por ejemplo Windows 11 o macOS 15.
 - Qué estabas haciendo cuando ocurrió y si vuelve a ocurrir.
 - Cuántas pantallas usas y con qué escala, si algo sale en mal lugar o con mal tamaño.
 - Una captura o grabación de pantalla, si la tienes.
 
-No pegues ningún código de activación en un issue: cualquiera puede leerlo.
+## Unas palabras del autor
+
+Hago Pet Cursor por mi cuenta, simplemente porque me gusta tener un animalito rondando el puntero mientras trabajo.
+
+**¿Por qué no es de código abierto?** No escondo cómo funciona la aplicación. Lo que me preocupa es que alguien la copie, le meta código malicioso y la reparta con el mismo nombre. Esta aplicación está en marcha todo el día en tu ordenador, así que quiero que solo tengas que confiar en un sitio: esta página.
+
+**¿Por qué el sistema avisa la primera vez?** Un certificado de firma cuesta dinero cada año y la aplicación es gratis, así que todavía no lo he comprado. A cambio, cada actualización lleva mi propia firma, y la aplicación solo la instala si esa firma es correcta.
+
+**Si algún día ya no puedo mantenerla,** prometo abrir el código fuente, para que quien siga queriendo a estos animales pueda seguir cuidándolos.
+
+Gracias por hacerles un hueco en tu pantalla.
+
+## Apoyar
+
+Todas las mascotas y funciones son gratis, sin código ni licencia. Si Pet Cursor te saca una sonrisa, puedes [invitar al autor a un café en Ko-fi](https://ko-fi.com/vinhhd227). En Vietnam, haz clic en **♥ Apoyar** en la ventana de ajustes y escanea el código con MoMo o una app bancaria.
+
+## Condiciones
+
+La aplicación es gratis, pero no es de código abierto. Se prohíbe copiarla para distribuirla, modificarla, aplicarle ingeniería inversa, insertarle código malicioso o usar sus dibujos en otro lugar. Para compartirla, envía el enlace a esta página. Consulta las [condiciones de uso](../LICENSE.md) completas (en vietnamita e inglés).
 
 ---
 

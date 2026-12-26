@@ -10,7 +10,7 @@ Con vật nhỏ sống trên màn hình và chạy theo con trỏ chuột của 
 
 **[Tải bản mới nhất](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
-Mọi con vật đều miễn phí tới hết ngày 31/01/2027.
+Miễn phí hoàn toàn. Thích thì ủng hộ tuỳ tâm.
 
 <img src="docs/demo-cat.gif" alt="Mèo chạy theo con trỏ, được vuốt ve rồi đuổi cuộn len">
 
@@ -50,7 +50,7 @@ Chín loại mèo, bảy loại chó và bốn loại capybara.
 
 <img src="docs/pets.png" alt="Chín loại mèo, bảy loại chó và bốn loại capybara" width="720">
 
-Con nào cũng đặt tên được, thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu riêng cho từng mắt.
+Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu riêng cho từng mắt.
 
 ## Tải về
 
@@ -96,29 +96,51 @@ Pet Cursor miễn phí. Nếu bạn quét mã ủng hộ trong app, tên ngườ
 
 ## Cài đặt
 
-App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống cạnh đồng hồ (Windows), rồi chọn **Cài đặt…**. Trong đó bạn đổi được loài, tên, cỡ, màu viền, mức bám theo chuột, đồ chơi và âm thanh. Muốn nó tự chạy khi mở máy thì bật **Mở cùng máy tính**.
+App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống cạnh đồng hồ (Windows), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, tên, cỡ, màu viền và màu mắt. Thẻ **Hành vi** để chỉnh mức bám theo chuột, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
+
+App có tiếng Việt, Anh, Trung (giản thể), Nhật, Hàn và Tây Ban Nha. Lần đầu mở, nó theo ngôn ngữ của máy.
 
 <img src="docs/settings.png" alt="Cửa sổ cài đặt ở giao diện sáng và tối" width="640">
 
 ## Cập nhật
 
-Từ bản 0.2.2, app tự cập nhật. Mỗi ngày nó hỏi trang này một lần, có bản mới thì tải về, kiểm chữ ký của tác giả rồi mới cài. Bản mới có hiệu lực từ lần mở app sau. Không thích thì tắt **Tự cập nhật** trong cài đặt. Ai đang dùng bản 0.2.1 thì tải tay một lần cuối.
+App không tự cập nhật. Muốn lên bản mới, bạn mở cài đặt, vào thẻ **Ứng dụng** rồi bấm **Cập nhật** cạnh số phiên bản. App tải bản mới từ trang này, kiểm chữ ký của tác giả rồi mới cài. Cài xong, mở lại app là dùng được.
+
+Riêng bản 0.2.2 vẫn tự lên bản mới. Ai đang dùng bản 0.2.1 thì tải tay một lần cuối.
 
 ## Quyền riêng tư
 
-App không thu thập và không gửi đi thông tin nào về bạn hay máy của bạn. Nó không đọc phím bạn gõ, chỉ biết lần gõ gần nhất cách đây bao lâu. Nó chỉ gọi mạng để hỏi GitHub xem có bản mới và tải bản đó về. Tắt **Tự cập nhật** thì nó không gọi mạng nữa.
+App không thu thập và không gửi đi thông tin nào về bạn hay máy của bạn. Nó không đọc phím bạn gõ, chỉ biết lần gõ gần nhất cách đây bao lâu. Nó chỉ gọi mạng khi bạn bấm **Cập nhật**, để hỏi GitHub xem có bản mới và tải bản đó về.
 
 ## Báo lỗi và góp ý
 
 Bấm nút **Báo lỗi** trong cửa sổ cài đặt, hoặc [mở một issue mới](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). Để lỗi được sửa nhanh, bạn ghi giúp:
 
-- Phiên bản app, xem trên thanh tiêu đề cửa sổ cài đặt, ví dụ "Pet Cursor 0.2.2".
+- Phiên bản app, xem trên thanh tiêu đề cửa sổ cài đặt, ví dụ "Pet Cursor 0.3.0".
 - Hệ điều hành và phiên bản, ví dụ Windows 11 hay macOS 15.
 - Bạn đang làm gì thì gặp lỗi, và lỗi có lặp lại không.
 - Số màn hình và tỉ lệ phóng, nếu lỗi về vị trí hay kích cỡ.
 - Ảnh chụp hoặc đoạn quay màn hình, nếu có.
 
-Đừng dán mã kích hoạt vào issue, vì ai cũng đọc được.
+## Đôi lời từ tác giả
+
+Pet Cursor là app mình làm một mình, vì thích có một con vật nhỏ quanh quẩn bên con trỏ chuột lúc làm việc.
+
+**Vì sao mã nguồn đóng?** Mình không giấu điều gì về cách app hoạt động. Mình chỉ sợ có người chép app, nhét mã độc vào rồi phát tán dưới tên của nó. App này chạy suốt ngày trên máy bạn, nên mình muốn bạn chỉ phải tin đúng một nơi, là trang này.
+
+**Vì sao hệ điều hành cảnh báo ở lần mở đầu?** Chứng chỉ ký app phải trả tiền hằng năm, mà app thì miễn phí nên mình chưa mua. Bù lại, mỗi bản cập nhật đều có chữ ký riêng của mình, và app chỉ cài bản có chữ ký đúng.
+
+**Nếu một ngày mình không duy trì được nữa,** mình hứa sẽ mở mã nguồn, để ai còn thương mấy con vật này có thể chăm chúng tiếp.
+
+Cảm ơn bạn đã cho chúng một chỗ trên màn hình.
+
+## Ủng hộ
+
+Mọi con vật và mọi tính năng đều miễn phí, không cần mã hay license. Nếu Pet Cursor làm bạn vui, mời tác giả một ly cà phê: bấm **♥ Ủng hộ** trong cửa sổ cài đặt rồi quét mã bằng MoMo hoặc app ngân hàng. Bao nhiêu cũng quý, 10.000 đ cũng được. Ở nước ngoài thì ủng hộ qua [Ko-fi](https://ko-fi.com/vinhhd227).
+
+## Điều khoản
+
+App miễn phí nhưng không phải mã nguồn mở. Nghiêm cấm sao chép để phát tán, sửa đổi, dịch ngược, chèn mã độc vào app hay lấy hình vẽ của nó dùng ở nơi khác. Muốn chia sẻ thì gửi bạn bè đường dẫn tới trang này. Đọc đủ ở [Điều khoản sử dụng](LICENSE.md).
 
 ---
 

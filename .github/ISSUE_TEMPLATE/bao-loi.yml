@@ -5,7 +5,7 @@ labels: ["lỗi"]
 body:
   - type: markdown
     attributes:
-      value: Cảm ơn bạn đã báo lỗi. Đừng dán mã kích hoạt vào đây, issue này ai cũng đọc được.
+      value: Cảm ơn bạn đã báo lỗi. Issue này ai cũng đọc được, nên đừng ghi thông tin riêng.
   - type: textarea
     id: chuyen-gi
     attributes:
@@ -36,7 +36,7 @@ body:
     id: phien-ban
     attributes:
       label: Phiên bản app
-      description: Số trong tên tệp bạn tải về, ví dụ 0.1.0.
+      description: Số trong tên tệp bạn tải về, ví dụ 0.3.0.
   - type: input
     id: man-hinh
     attributes:
