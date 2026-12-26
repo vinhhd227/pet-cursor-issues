@@ -144,4 +144,4 @@ The app is free, but it is not open source. Copying it for distribution, modifyi
 
 ---
 
-This repository is for downloads, bug reports and ideas. The source code is not here.<br>Pet Cursor is written and drawn by [@vinhhd227](https://github.com/vinhhd227).
+This repository is for downloads, bug reports and ideas. The source code is not here.<br>Made by [@vinhhd](https://github.com/vinhhd227) and Clawd

@@ -144,4 +144,4 @@ Pet Cursor는 혼자 만들고 있습니다. 일하는 동안 포인터 곁을 �
 
 ---
 
-이 저장소는 앱 다운로드, 버그 신고, 제안을 위한 곳입니다. 소스 코드는 여기에 없습니다.<br>Pet Cursor를 만들고 그린 사람: [@vinhhd227](https://github.com/vinhhd227)
+이 저장소는 앱 다운로드, 버그 신고, 제안을 위한 곳입니다. 소스 코드는 여기에 없습니다.<br>Made by [@vinhhd](https://github.com/vinhhd227) and Clawd

@@ -144,4 +144,4 @@ Pet Cursor 是我一个人做的，原因很简单：我喜欢工作时有只小
 
 ---
 
-本仓库用于下载应用、报告问题和提出建议，不包含源代码。<br>Pet Cursor 由 [@vinhhd227](https://github.com/vinhhd227) 编写和绘制。
+本仓库用于下载应用、报告问题和提出建议，不包含源代码。<br>Made by [@vinhhd](https://github.com/vinhhd227) and Clawd
