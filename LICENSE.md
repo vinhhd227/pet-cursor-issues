@@ -34,7 +34,8 @@ hay cam kết hỗ trợ nào.
 
 ## Phần của bên thứ ba
 
-Một số thư viện trong app thuộc về tác giả của chúng và theo giấy phép riêng của chúng.
+App có dùng thư viện mã nguồn mở và một phông chữ của người khác. Chúng thuộc về tác giả của chúng và theo giấy phép riêng; các điều cấm ở trên
+không áp dụng cho chúng. Tên, bản quyền và nguyên văn giấy phép nằm ở [THIRD-PARTY.md](THIRD-PARTY.md).
 
 Chữ trên thẻ tên dùng phông [Shantell Sans](https://github.com/arrowtype/shantell-sans), © 2022 The Shantell Sans Project Authors, theo
 [SIL Open Font License 1.1](https://openfontlicense.org), đã rút gọn và đổi tên.
@@ -93,7 +94,8 @@ promise of support.
 
 ## Third-party parts
 
-Some libraries in the app belong to their own authors and are covered by their own licences.
+The app uses open-source libraries and a font made by other people. They belong to their authors and are covered by their own licences; the
+restrictions above do not apply to them. Names, copyright notices and full licence texts are in [THIRD-PARTY.md](THIRD-PARTY.md).
 
 The name tag is set in [Shantell Sans](https://github.com/arrowtype/shantell-sans), © 2022 The Shantell Sans Project Authors, under the
 [SIL Open Font License 1.1](https://openfontlicense.org), reduced and renamed.
