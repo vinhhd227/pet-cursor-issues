@@ -10,7 +10,7 @@
 
 **[下载最新版本](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
-[![下载量](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%E4%B8%8B%E8%BD%BD%E9%87%8F)](https://github.com/vinhhd227/pet-cursor-issues/releases)
+[![下载量](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%E4%B8%8B%E8%BD%BD%E9%87%8F)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![星标](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=%E6%98%9F%E6%A0%87&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
 完全免费，喜欢的话可以自愿支持。
 

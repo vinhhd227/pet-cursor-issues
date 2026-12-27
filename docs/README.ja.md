@@ -10,7 +10,7 @@
 
 **[最新版をダウンロード](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
 
-[![ダウンロード数](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%95%B0)](https://github.com/vinhhd227/pet-cursor-issues/releases)
+[![ダウンロード数](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%95%B0)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![スター](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=%E3%82%B9%E3%82%BF%E3%83%BC&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
 完全無料。気に入ったら、お気持ちで応援を。
 
