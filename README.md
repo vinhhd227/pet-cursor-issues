@@ -4,11 +4,11 @@
 
 # Pet Cursor
 
-Con vật nhỏ sống trên màn hình và chạy theo con trỏ chuột của bạn.<br>Có mèo, chó và capybara, mỗi loài một tính nết.
+Con vật nhỏ sống trên màn hình và chạy theo con trỏ chuột của bạn.<br>Có mèo, chó, capybara, lợn, cánh cụt và gấu mèo, mỗi loài một tính nết.
 
 **Tiếng Việt** · [English](docs/README.en.md) · [简体中文](docs/README.zh-CN.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Español](docs/README.es.md)
 
-**[Tải bản mới nhất](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
+**[Tải bản mới nhất](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux (bản thử)
 
 [![lượt tải](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![sao](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=sao&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
@@ -46,11 +46,23 @@ Bạn cũng có thể ẩn hẳn mũi tên và để con vật làm con trỏ, b
 
 <img src="docs/demo-capybara.gif" alt="Capybara phơi bụng rồi đi tắm suối">
 
-## Hai mươi con để chọn
+**Lợn** lấy mũi ủi cuộn len cho lăn đi rồi lon ton chạy theo. Được vuốt thì đổ kềnh ra, ụt ịt khe khẽ.
 
-Chín loại mèo, bảy loại chó và bốn loại capybara.
+<img src="docs/demo-pig.gif" alt="Lợn phơi bụng rồi ủi cuộn len">
 
-<img src="docs/pets.png" alt="Chín loại mèo, bảy loại chó và bốn loại capybara" width="720">
+**Cánh cụt** đi lạch bạch bằng hai chân, chạy nhanh thì nằm trượt trên bụng. Nó chơi quả cầu tuyết, phao câu và bi băng, ngồi rảnh thì ngậm con cá.
+
+<img src="docs/demo-penguin.gif" alt="Cánh cụt đẩy quả cầu tuyết rồi ngồi ngậm cá">
+
+**Gấu mèo** mê những thứ nhặt được: giấy vo viên, bi ve, quả óc chó. Ngồi rảnh thì hai tay cầm bánh quy gặm dần.
+
+<img src="docs/demo-raccoon.gif" alt="Gấu mèo phơi bụng, vồ giấy vo viên rồi ngồi gặm bánh quy">
+
+## Hai mươi sáu con để chọn
+
+Chín loại mèo, bảy loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo.
+
+<img src="docs/pets.png" alt="Chín loại mèo, bảy loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo" width="720">
 
 Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu riêng cho từng mắt.
 
@@ -60,8 +72,9 @@ Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng th�
 |---|---|---|
 | macOS | `pet-cursor-<phiên bản>-macos.dmg` | macOS 11 trở lên, máy Apple Silicon hoặc Intel |
 | Windows | `pet-cursor-<phiên bản>-windows.exe` | Windows 10 hoặc 11, 64 bit |
+| Linux (bản thử) | `pet-cursor-<phiên bản>-linux.tar.gz`, máy ARM64 thì `pet-cursor-<phiên bản>-linux-arm64.tar.gz` | X11, KDE Plasma, hoặc GNOME 45 trở lên |
 
-Cả hai tệp nằm ở trang [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). App chưa có chữ ký của nhà phát hành, nên lần mở đầu hệ điều hành sẽ cảnh báo. Bạn chỉ phải cho phép một lần, theo các bước dưới đây.
+Các tệp nằm ở trang [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). App chưa có chữ ký của nhà phát hành, nên lần mở đầu macOS và Windows sẽ cảnh báo. Bạn chỉ phải cho phép một lần, theo các bước dưới đây.
 
 ### Tải an toàn
 
@@ -81,6 +94,12 @@ macOS, mở Terminal trong thư mục chứa tệp:
 shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
+Linux, mở Terminal trong thư mục chứa tệp:
+
+```sh
+sha256sum pet-cursor-*-linux*.tar.gz
+```
+
 Mã khác nhau thì đừng mở tệp, và [báo cho tôi](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
 
 Pet Cursor miễn phí. Nếu bạn quét mã ủng hộ trong app, tên người nhận phải là **HOANG DONG VINH**. Trang Ko-fi duy nhất là [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227). Thấy tên khác thì đừng chuyển tiền.
@@ -96,9 +115,19 @@ Pet Cursor miễn phí. Nếu bạn quét mã ủng hộ trong app, tên ngườ
 1. Chạy tệp `.exe`. Không cần cài đặt gì thêm.
 2. Nếu hiện "Windows protected your PC", bấm **More info** rồi **Run anyway**.
 
+### Linux (bản thử)
+
+Bản này mới chạy trong máy ảo, chưa qua máy Linux thật, nên có thể còn lỗi. Bạn dùng thử thì [báo cho tôi](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose), cả khi nó chạy tốt.
+
+1. Giải nén tệp `.tar.gz` rồi bấm đúp vào `pet-cursor`. Không cần cài thêm gì. Muốn có app trong menu ứng dụng thì chạy `./them-vao-menu.sh`.
+2. Trên X11 và KDE Plasma, con vật theo chuột ngay. Trên GNOME dùng Wayland, vào **Cài đặt… → Ứng dụng**, bấm **Bật** ở dòng **Thấy con trỏ**, rồi đăng xuất và đăng nhập lại.
+3. Không thấy hình con vật ở khay hệ thống thì mở app thêm lần nữa, cửa sổ cài đặt sẽ hiện ra.
+
+Trên Sway, Hyprland và các môi trường Wayland khác, con vật chỉ thấy con trỏ khi chuột ở trên app chạy qua XWayland.
+
 ## Cài đặt
 
-App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống cạnh đồng hồ (Windows), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, tên, cỡ, màu viền và màu mắt. Thẻ **Hành vi** để chỉnh mức bám theo chuột, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
+App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống (Windows, Linux), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, tên, cỡ, màu viền và màu mắt. Thẻ **Hành vi** để chỉnh mức bám theo chuột, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
 
 App có tiếng Việt, Anh, Trung (giản thể), Nhật, Hàn và Tây Ban Nha. Lần đầu mở, nó theo ngôn ngữ của máy.
 
@@ -118,8 +147,8 @@ App không thu thập và không gửi đi thông tin nào về bạn hay máy c
 
 Bấm nút **Báo lỗi** trong cửa sổ cài đặt, hoặc [mở một issue mới](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). Để lỗi được sửa nhanh, bạn ghi giúp:
 
-- Phiên bản app, xem trên thanh tiêu đề cửa sổ cài đặt, ví dụ "Pet Cursor 0.3.0".
-- Hệ điều hành và phiên bản, ví dụ Windows 11 hay macOS 15.
+- Phiên bản app, xem trên thanh tiêu đề cửa sổ cài đặt, ví dụ "Pet Cursor 0.6.0".
+- Hệ điều hành và phiên bản, ví dụ Windows 11 hay macOS 15. Dùng Linux thì ghi cả môi trường, ví dụ Ubuntu 26.04 với GNOME.
 - Bạn đang làm gì thì gặp lỗi, và lỗi có lặp lại không.
 - Số màn hình và tỉ lệ phóng, nếu lỗi về vị trí hay kích cỡ.
 - Ảnh chụp hoặc đoạn quay màn hình, nếu có.

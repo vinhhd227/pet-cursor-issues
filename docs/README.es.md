@@ -4,11 +4,11 @@
 
 # Pet Cursor
 
-Una pequeña mascota que vive en tu pantalla y persigue el puntero del ratón.<br>Hay gatos, perros y capibaras, cada uno con su carácter.
+Una pequeña mascota que vive en tu pantalla y persigue el puntero del ratón.<br>Hay gatos, perros, capibaras, cerdos, un pingüino y un mapache, cada uno con su carácter.
 
 [Tiếng Việt](../README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español**
 
-**[Descargar la última versión](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
+**[Descargar la última versión](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux (versión de prueba)
 
 [![descargas](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=descargas)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![estrellas](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=estrellas&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
@@ -46,11 +46,23 @@ También puedes ocultar la flecha y dejar que la mascota sea el puntero: hará c
 
 <img src="demo-capybara.gif" alt="Un capibara enseña la panza y luego se da un baño caliente">
 
-## Veinte mascotas para elegir
+**Los cerdos** empujan el ovillo con el hocico y trotan tras él. Si acaricias a uno, se tumba y gruñe bajito.
 
-Nueve gatos, siete perros y cuatro capibaras.
+<img src="demo-pig.gif" alt="Un cerdo enseña la panza y luego empuja un ovillo">
 
-<img src="pets-es.png" alt="Nueve gatos, siete perros y cuatro capibaras" width="720">
+**El pingüino** camina balanceándose sobre dos patas y, cuando tiene prisa, se desliza sobre la panza. Juega con una bola de nieve, una boya de pesca y una bola de hielo, y mientras descansa sujeta un pez con el pico.
+
+<img src="demo-penguin.gif" alt="Un pingüino empuja una bola de nieve y luego se sienta con un pez en el pico">
+
+**El mapache** adora lo que se encuentra por ahí: papel arrugado, una canica, una nuez. Mientras descansa, mordisquea una galleta que sujeta con las dos manos.
+
+<img src="demo-raccoon.gif" alt="Un mapache enseña la panza, salta sobre un papel arrugado y luego mordisquea una galleta">
+
+## Veintiséis mascotas para elegir
+
+Nueve gatos, siete perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache.
+
+<img src="pets-es.png" alt="Nueve gatos, siete perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache" width="720">
 
 Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en cuando aparece una etiqueta sobre su cabeza mientras está quieta. En los gatos, incluso puedes elegir el color de cada ojo.
 
@@ -60,8 +72,9 @@ Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en 
 |---|---|---|
 | macOS | `pet-cursor-<versión>-macos.dmg` | macOS 11 o posterior, Apple Silicon o Intel |
 | Windows | `pet-cursor-<versión>-windows.exe` | Windows 10 u 11, 64 bits |
+| Linux (versión de prueba) | `pet-cursor-<versión>-linux.tar.gz`, o `pet-cursor-<versión>-linux-arm64.tar.gz` para ARM64 | X11, KDE Plasma o GNOME 45 o posterior |
 
-Ambos archivos están en la página de [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). La aplicación todavía no lleva la firma de un editor registrado, así que el sistema te avisará la primera vez que la abras. Solo tienes que permitirla una vez, con estos pasos.
+Todos los archivos están en la página de [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). La aplicación todavía no lleva la firma de un editor registrado, así que macOS y Windows te avisarán la primera vez que la abras. Solo tienes que permitirla una vez, con estos pasos.
 
 ### Descarga segura
 
@@ -81,6 +94,12 @@ macOS, en Terminal, desde la carpeta del archivo:
 shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
+Linux, en una terminal, desde la carpeta del archivo:
+
+```sh
+sha256sum pet-cursor-*-linux*.tar.gz
+```
+
 Si no coinciden, no abras el archivo y [avísame](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
 
 Pet Cursor es gratis. Si escaneas el código de apoyo de la aplicación, el destinatario debe ser **HOANG DONG VINH**. La única página de Ko-fi es [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227). Si ves otro nombre, no envíes dinero.
@@ -96,9 +115,19 @@ Pet Cursor es gratis. Si escaneas el código de apoyo de la aplicación, el dest
 1. Ejecuta el archivo `.exe`. No hay que instalar nada.
 2. Si aparece «Windows protegió su PC», haz clic en **Más información** y luego en **Ejecutar de todas formas**.
 
+### Linux (versión de prueba)
+
+Esta versión solo se ha probado en máquinas virtuales, no en un ordenador real con Linux, así que puede tener fallos. Si la pruebas, [cuéntame qué tal te ha ido](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose), aunque todo funcione bien.
+
+1. Descomprime el archivo `.tar.gz` y haz doble clic en `pet-cursor`. No hay que instalar nada más. Para añadirla al menú de aplicaciones, ejecuta `./them-vao-menu.sh`.
+2. En X11 y KDE Plasma, la mascota sigue al ratón enseguida. En GNOME con Wayland, abre **Ajustes… → Aplicación**, haz clic en **Activar** junto a **Ver el puntero**, cierra la sesión y vuelve a entrar.
+3. Si no ves la mascota en la bandeja del sistema, abre la aplicación otra vez y aparecerá la ventana de ajustes.
+
+En Sway, Hyprland y otros entornos Wayland, la mascota solo ve el puntero cuando está sobre aplicaciones que funcionan a través de XWayland.
+
 ## Ajustes
 
-No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema junto al reloj (Windows), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
+No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
 
 La aplicación está en vietnamita, inglés, chino simplificado, japonés, coreano y español. La primera vez que la abres, usa el idioma de tu sistema.
 
@@ -118,8 +147,8 @@ La aplicación no recopila ni envía ningún dato sobre ti o tu ordenador. No le
 
 Haz clic en **Informar** en la ventana de ajustes o [abre un issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). Los formularios están en vietnamita, pero puedes escribir en español o en inglés. Ayuda mucho que incluyas:
 
-- La versión de la aplicación, que aparece en la barra de título de los ajustes, por ejemplo «Pet Cursor 0.3.0».
-- Tu sistema y su versión, por ejemplo Windows 11 o macOS 15.
+- La versión de la aplicación, que aparece en la barra de título de los ajustes, por ejemplo «Pet Cursor 0.6.0».
+- Tu sistema y su versión, por ejemplo Windows 11 o macOS 15. En Linux, indica también el escritorio, por ejemplo Ubuntu 26.04 con GNOME.
 - Qué estabas haciendo cuando ocurrió y si vuelve a ocurrir.
 - Cuántas pantallas usas y con qué escala, si algo sale en mal lugar o con mal tamaño.
 - Una captura o grabación de pantalla, si la tienes.

@@ -4,11 +4,11 @@
 
 # Pet Cursor
 
-画面の中で暮らし、マウスポインターを追いかける小さなペット。<br>猫、犬、カピバラがいて、性格もそれぞれです。
+画面の中で暮らし、マウスポインターを追いかける小さなペット。<br>猫、犬、カピバラ、ブタ、ペンギン、アライグマがいて、性格もそれぞれです。
 
 [Tiếng Việt](../README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md)
 
-**[最新版をダウンロード](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
+**[最新版をダウンロード](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux（試用版）
 
 [![ダウンロード数](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%95%B0)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![スター](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=%E3%82%B9%E3%82%BF%E3%83%BC&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
@@ -46,11 +46,23 @@
 
 <img src="demo-capybara.gif" alt="カピバラがおなかを見せ、温泉に入る">
 
-## 選べる20匹
+**ブタ**は鼻先で毛糸玉を転がし、とことこ追いかけます。なでるとごろんと寝転び、小さくブウブウ鳴きます。
 
-猫9種類、犬7種類、カピバラ4種類。
+<img src="demo-pig.gif" alt="ブタがおなかを見せ、毛糸玉を鼻で転がす">
 
-<img src="pets-ja.png" alt="猫9種類、犬7種類、カピバラ4種類" width="720">
+**ペンギン**は二本足でよちよち歩き、急ぐとおなかで滑ります。遊び道具は雪玉、釣りの浮き、氷の玉。のんびり座っているときは、魚をくわえています。
+
+<img src="demo-penguin.gif" alt="ペンギンが雪玉を押し、座って魚をくわえる">
+
+**アライグマ**は拾いものが大好き。丸めた紙、ビー玉、クルミで遊びます。のんびり座っているときは、両手でクッキーを持って少しずつかじります。
+
+<img src="demo-raccoon.gif" alt="アライグマがおなかを見せ、丸めた紙に飛びかかり、座ってクッキーをかじる">
+
+## 選べる26匹
+
+猫9種類、犬7種類、カピバラ4種類、ブタ4種類、ペンギンとアライグマが1匹ずつ。
+
+<img src="pets-ja.png" alt="猫9種類、犬7種類、カピバラ4種類、ブタ4種類、ペンギンとアライグマが1匹ずつ" width="720">
 
 どの子にも名前を付けられます。**名前を表示**をオンにすると、立ち止まっているとき、ときどき頭の上に名札が出ます。猫は左右の目の色を別々に選べます。
 
@@ -60,8 +72,9 @@
 |---|---|---|
 | macOS | `pet-cursor-<バージョン>-macos.dmg` | macOS 11 以降、Apple シリコンまたは Intel |
 | Windows | `pet-cursor-<バージョン>-windows.exe` | Windows 10 または 11、64 ビット |
+| Linux（試用版） | `pet-cursor-<バージョン>-linux.tar.gz`、ARM64 のパソコンは `pet-cursor-<バージョン>-linux-arm64.tar.gz` | X11、KDE Plasma、または GNOME 45 以降 |
 
-どちらのファイルも [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) ページにあります。アプリにはまだ発行元の署名がないため、初めて開くときに OS の警告が出ます。次の手順で一度許可すれば、あとは普通に開けます。
+ファイルはすべて [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) ページにあります。アプリにはまだ発行元の署名がないため、macOS と Windows では、初めて開くときに警告が出ます。次の手順で一度許可すれば、あとは普通に開けます。
 
 ### 安全にダウンロードするには
 
@@ -81,6 +94,12 @@ macOS：ファイルのあるフォルダでターミナルを開きます。
 shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
+Linux：ファイルのあるフォルダーで端末を開きます。
+
+```sh
+sha256sum pet-cursor-*-linux*.tar.gz
+```
+
 値が違う場合はファイルを開かず、[お知らせください](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。
 
 Pet Cursor は無料です。アプリ内の応援用コードを読み取ったとき、受取人は必ず **HOANG DONG VINH** と表示されます。Ko-fi のページは [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227) だけです。別の名前が表示されたら、送金しないでください。
@@ -96,9 +115,19 @@ Pet Cursor は無料です。アプリ内の応援用コードを読み取った
 1. `.exe` ファイルを実行します。インストールは不要です。
 2. 「Windows によって PC が保護されました」と表示されたら、**詳細情報**、**実行**の順にクリックします。
 
+### Linux（試用版）
+
+この版は仮想マシンでしか試しておらず、実際の Linux パソコンではまだ動かしていません。不具合が残っているかもしれません。使ってみたら、うまく動いた場合も含めて[様子を教えてください](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。
+
+1. `.tar.gz` ファイルを展開し、`pet-cursor` をダブルクリックします。ほかに入れるものはありません。アプリのメニューに加えるには、`./them-vao-menu.sh` を実行します。
+2. X11 と KDE Plasma では、すぐにマウスを追いかけます。Wayland の GNOME では、**設定… → アプリ** を開き、**ポインターの検出** の横にある **オン** をクリックしてから、ログアウトしてログインし直します。
+3. システムトレイにペットの顔が見当たらないときは、アプリをもう一度開くと設定ウィンドウが出ます。
+
+Sway や Hyprland など、ほかの Wayland 環境では、XWayland で動くアプリの上にマウスがあるときだけ、ペットにポインターが見えます。
+
 ## 設定
 
-メインウィンドウはありません。メニューバー（macOS）または時計の横のシステムトレイ（Windows）にあるペットの顔をクリックし、**設定…** を選びます。**ペット** タブでは種類、名前、大きさ、縁取り、目の色を、**行動** タブではマウスを追う近さ、おもちゃ、音を変えられます。**アプリ** タブには言語、**パソコンの起動時に開く**、更新ボタンがあります。
+メインウィンドウはありません。メニューバー（macOS）またはシステムトレイ（Windows、Linux）にあるペットの顔をクリックし、**設定…** を選びます。**ペット** タブでは種類、名前、大きさ、縁取り、目の色を、**行動** タブではマウスを追う近さ、おもちゃ、音を変えられます。**アプリ** タブには言語、**パソコンの起動時に開く**、更新ボタンがあります。
 
 表示言語はベトナム語、英語、簡体字中国語、日本語、韓国語、スペイン語です。初めて開いたときは、パソコンの言語に合わせます。
 
@@ -118,8 +147,8 @@ Pet Cursor は無料です。アプリ内の応援用コードを読み取った
 
 設定ウィンドウの **不具合報告** をクリックするか、[issue を作成](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)してください。フォームはベトナム語ですが、日本語や英語で書いていただいて構いません。次の情報があると助かります。
 
-- アプリのバージョン。設定ウィンドウのタイトルバーに「Pet Cursor 0.3.0」のように表示されます。
-- OS とそのバージョン（例：Windows 11、macOS 15）。
+- アプリのバージョン。設定ウィンドウのタイトルバーに「Pet Cursor 0.6.0」のように表示されます。
+- OS とそのバージョン（例：Windows 11、macOS 15）。Linux の場合はデスクトップ環境も（例：Ubuntu 26.04 と GNOME）。
 - 何をしていたときに起きたか、もう一度起きるか。
 - 位置や大きさの不具合の場合は、画面の数と拡大率。
 - あれば、スクリーンショットや画面の録画。

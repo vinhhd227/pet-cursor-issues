@@ -30,13 +30,14 @@ body:
         - Windows 10
         - macOS (máy Apple Silicon)
         - macOS (máy Intel)
+        - Linux (bản thử)
     validations:
       required: true
   - type: input
     id: phien-ban
     attributes:
       label: Phiên bản app
-      description: Số trong tên tệp bạn tải về, ví dụ 0.3.0.
+      description: Số trong tên tệp bạn tải về, ví dụ 0.6.0.
   - type: input
     id: man-hinh
     attributes:

@@ -4,11 +4,11 @@
 
 # Pet Cursor
 
-一只住在屏幕上、追着鼠标指针跑的小宠物。<br>有猫、狗和水豚，每种都有自己的脾气。
+一只住在屏幕上、追着鼠标指针跑的小宠物。<br>有猫、狗、水豚、猪、企鹅和浣熊，每种都有自己的脾气。
 
 [Tiếng Việt](../README.md) · [English](README.en.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
-**[下载最新版本](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
+**[下载最新版本](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux（试用版）
 
 [![下载量](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%E4%B8%8B%E8%BD%BD%E9%87%8F)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![星标](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=%E6%98%9F%E6%A0%87&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
@@ -46,11 +46,23 @@
 
 <img src="demo-capybara.gif" alt="水豚露出肚皮，然后去泡温泉">
 
-## 二十只宠物任你挑
+**猪**：用鼻子把毛线球拱着滚，再小跑着追上去。摸摸它，它就翻倒在地，轻轻哼哼。
 
-九种猫、七种狗和四种水豚。
+<img src="demo-pig.gif" alt="猪露出肚皮，然后拱毛线球">
 
-<img src="pets-zh.png" alt="九种猫、七种狗和四种水豚" width="720">
+**企鹅**：用两条腿摇摇摆摆地走，跑快了就趴下用肚皮滑行。它爱玩雪球、鱼漂和冰球，闲坐时嘴里叼着一条鱼。
+
+<img src="demo-penguin.gif" alt="企鹅推雪球，然后坐下叼着鱼">
+
+**浣熊**：最爱捡来的小东西：纸团、玻璃弹珠、核桃。闲坐时用两只爪子捧着饼干慢慢啃。
+
+<img src="demo-raccoon.gif" alt="浣熊露出肚皮，扑向纸团，然后坐下啃饼干">
+
+## 二十六只宠物任你挑
+
+九种猫、七种狗、四种水豚、四种猪、一只企鹅和一只浣熊。
+
+<img src="pets-zh.png" alt="九种猫、七种狗、四种水豚、四种猪、一只企鹅和一只浣熊" width="720">
 
 每一只都可以取名字。打开**显示名字**后，它站着不动时，头顶偶尔会出现名牌。猫还可以分别选择两只眼睛的颜色。
 
@@ -60,8 +72,9 @@
 |---|---|---|
 | macOS | `pet-cursor-<版本号>-macos.dmg` | macOS 11 或更高版本，Apple 芯片或 Intel |
 | Windows | `pet-cursor-<版本号>-windows.exe` | Windows 10 或 11，64 位 |
+| Linux（试用版） | `pet-cursor-<版本号>-linux.tar.gz`，ARM64 电脑用 `pet-cursor-<版本号>-linux-arm64.tar.gz` | X11、KDE Plasma，或 GNOME 45 及更高版本 |
 
-两个文件都在 [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) 页面。应用目前还没有发行者签名，所以第一次打开时系统会发出警告。按下面的步骤允许一次即可。
+所有文件都在 [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) 页面。应用目前还没有发行者签名，所以第一次打开时 macOS 和 Windows 会发出警告。按下面的步骤允许一次即可。
 
 ### 安全下载
 
@@ -81,6 +94,12 @@ macOS：在文件所在的文件夹中打开“终端”：
 shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
+Linux：在文件所在的文件夹中打开终端：
+
+```sh
+sha256sum pet-cursor-*-linux*.tar.gz
+```
+
 如果不一致，请不要打开该文件，并[告诉我](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。
 
 Pet Cursor 是免费的。如果你扫描应用内的赞助二维码，收款人必须是 **HOANG DONG VINH**。唯一的 Ko-fi 页面是 [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227)。如果显示其他名字，请不要付款。
@@ -96,9 +115,19 @@ Pet Cursor 是免费的。如果你扫描应用内的赞助二维码，收款人
 1. 运行 `.exe` 文件，无需安装。
 2. 如果出现“Windows 已保护你的电脑”，点击**更多信息**，再点击**仍要运行**。
 
+### Linux（试用版）
+
+这个版本只在虚拟机中测试过，还没有在真正的 Linux 电脑上运行过，可能会有问题。如果你试用了，无论是否顺利，都欢迎[告诉我](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。
+
+1. 解压 `.tar.gz` 文件，双击 `pet-cursor`，无需安装其他东西。想把它加入应用菜单，请运行 `./them-vao-menu.sh`。
+2. 在 X11 和 KDE Plasma 上，宠物会立刻跟着鼠标走。在使用 Wayland 的 GNOME 上，打开**设置… → 应用**，点击**看到指针**旁边的**启用**，然后注销并重新登录。
+3. 如果系统托盘里没有宠物头像，再打开一次应用，设置窗口就会出现。
+
+在 Sway、Hyprland 等其他 Wayland 环境中，只有当鼠标位于通过 XWayland 运行的应用上时，宠物才能看到指针。
+
 ## 设置
 
-应用没有主窗口。点击菜单栏（macOS）或时钟旁系统托盘（Windows）里的宠物头像，然后选择**设置…**。**宠物**标签页可以选择种类、名字、大小、描边和眼睛颜色；**行为**标签页可以调整跟随鼠标的紧密程度、玩具和声音；**应用**标签页有语言、**开机时启动**和更新按钮。
+应用没有主窗口。点击菜单栏（macOS）或系统托盘（Windows、Linux）里的宠物头像，然后选择**设置…**。**宠物**标签页可以选择种类、名字、大小、描边和眼睛颜色；**行为**标签页可以调整跟随鼠标的紧密程度、玩具和声音；**应用**标签页有语言、**开机时启动**和更新按钮。
 
 应用支持越南语、英语、简体中文、日语、韩语和西班牙语。第一次打开时会使用系统的语言。
 
@@ -118,8 +147,8 @@ Pet Cursor 是免费的。如果你扫描应用内的赞助二维码，收款人
 
 点击设置窗口中的**反馈问题**，或[新建一个 issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。表单是越南语的，但你可以用中文或英文填写。如果能提供以下信息，问题会更快解决：
 
-- 应用版本，显示在设置窗口的标题栏，例如“Pet Cursor 0.3.0”。
-- 操作系统及版本，例如 Windows 11 或 macOS 15。
+- 应用版本，显示在设置窗口的标题栏，例如“Pet Cursor 0.6.0”。
+- 操作系统及版本，例如 Windows 11 或 macOS 15。如果是 Linux，请一并写明桌面环境，例如 Ubuntu 26.04 和 GNOME。
 - 出问题时你在做什么，问题能否重现。
 - 如果是位置或大小的问题，请说明有几个屏幕以及缩放比例。
 - 截图或录屏（如果有）。

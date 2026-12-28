@@ -4,11 +4,11 @@
 
 # Pet Cursor
 
-A tiny pet that lives on your screen and chases your mouse pointer.<br>Cats, dogs and capybaras, each with a temperament of its own.
+A tiny pet that lives on your screen and chases your mouse pointer.<br>Cats, dogs, capybaras, pigs, a penguin and a raccoon, each with a temperament of its own.
 
 [Tiếng Việt](../README.md) · **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
-**[Download the latest version](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
+**[Download the latest version](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux (trial)
 
 [![downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=downloads)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![stars](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=stars&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
@@ -46,11 +46,23 @@ You can also hide the arrow and let the pet be the pointer, clicking with its fr
 
 <img src="demo-capybara.gif" alt="A capybara shows its belly, then takes a hot bath">
 
-## Twenty pets to choose from
+**Pigs** nudge the yarn along with their snouts and trot after it. Pet one and it flops over with a soft grunt.
 
-Nine cats, seven dogs and four capybaras.
+<img src="demo-pig.gif" alt="A pig shows its belly, then nudges a ball of yarn">
 
-<img src="pets-en.png" alt="Nine cats, seven dogs and four capybaras" width="720">
+**The penguin** waddles on two legs, and slides on its belly when it is in a hurry. It plays with a snowball, a fishing float and an ice ball, and holds a fish in its beak while it rests.
+
+<img src="demo-penguin.gif" alt="A penguin pushes a snowball, then sits with a fish in its beak">
+
+**The raccoon** loves things it has found: crumpled paper, a glass marble, a walnut. While it rests, it nibbles a cookie held in both paws.
+
+<img src="demo-raccoon.gif" alt="A raccoon shows its belly, pounces on crumpled paper, then nibbles a cookie">
+
+## Twenty-six pets to choose from
+
+Nine cats, seven dogs, four capybaras, four pigs, a penguin and a raccoon.
+
+<img src="pets-en.png" alt="Nine cats, seven dogs, four capybaras, four pigs, a penguin and a raccoon" width="720">
 
 You can name any of them. Turn on **Show name** and a name tag appears above its head now and then while it stands still. For cats, you can even pick a colour for each eye.
 
@@ -60,8 +72,9 @@ You can name any of them. Turn on **Show name** and a name tag appears above its
 |---|---|---|
 | macOS | `pet-cursor-<version>-macos.dmg` | macOS 11 or later, Apple Silicon or Intel |
 | Windows | `pet-cursor-<version>-windows.exe` | Windows 10 or 11, 64-bit |
+| Linux (trial) | `pet-cursor-<version>-linux.tar.gz`, or `pet-cursor-<version>-linux-arm64.tar.gz` for ARM64 | X11, KDE Plasma, or GNOME 45 or later |
 
-Both files are on the [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) page. The app is not signed by a registered publisher yet, so your system will warn you the first time you open it. You only need to allow it once, as described below.
+All the files are on the [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) page. The app is not signed by a registered publisher yet, so macOS and Windows will warn you the first time you open it. You only need to allow it once, as described below.
 
 ### Download safely
 
@@ -81,6 +94,12 @@ macOS, in Terminal, from the folder that holds the file:
 shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
+Linux, in a terminal, from the folder that holds the file:
+
+```sh
+sha256sum pet-cursor-*-linux*.tar.gz
+```
+
 If they differ, do not open the file, and [let me know](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
 
 Pet Cursor is free. If you scan the support code in the app, the recipient must be **HOANG DONG VINH**. The only Ko-fi page is [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227). If you see any other name, do not send money.
@@ -96,9 +115,19 @@ Pet Cursor is free. If you scan the support code in the app, the recipient must 
 1. Run the `.exe` file. There is nothing to install.
 2. If you see "Windows protected your PC", click **More info**, then **Run anyway**.
 
+### Linux (trial)
+
+This version has only been tested in virtual machines, not on a real Linux computer, so expect some bugs. If you try it, please [tell me how it went](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose), even if all is well.
+
+1. Unpack the `.tar.gz` file and double-click `pet-cursor`. There is nothing else to install. To add it to your application menu, run `./them-vao-menu.sh`.
+2. On X11 and KDE Plasma, the pet follows the mouse right away. On GNOME with Wayland, open **Settings… → App**, click **Turn on** next to **See the pointer**, then log out and back in.
+3. If you do not see the pet in the system tray, open the app once more and the settings window will appear.
+
+On Sway, Hyprland and other Wayland desktops, the pet only sees the pointer while it is over apps that run through XWayland.
+
 ## Settings
 
-There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray by the clock (Windows), then choose **Settings…**. The **Pet** tab has the species, name, size, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
+There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, name, size, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
 
 The app speaks Vietnamese, English, Simplified Chinese, Japanese, Korean and Spanish. The first time you open it, it follows your system language.
 
@@ -118,8 +147,8 @@ The app collects nothing and sends nothing about you or your computer. It never 
 
 Click **Report bug** in the settings window, or [open an issue](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose). The forms are in Vietnamese, but you are welcome to write in English. It helps to include:
 
-- The app version, shown in the title bar of the settings window, such as "Pet Cursor 0.3.0".
-- Your system and its version, such as Windows 11 or macOS 15.
+- The app version, shown in the title bar of the settings window, such as "Pet Cursor 0.6.0".
+- Your system and its version, such as Windows 11 or macOS 15. On Linux, include your desktop too, such as Ubuntu 26.04 with GNOME.
 - What you were doing when it happened, and whether it happens again.
 - How many screens you use and their scaling, if something is in the wrong place or the wrong size.
 - A screenshot or screen recording, if you have one.

@@ -4,11 +4,11 @@
 
 # Pet Cursor
 
-화면 속에 살면서 마우스 포인터를 따라다니는 작은 반려동물.<br>고양이, 강아지, 카피바라가 있고 성격도 저마다 다릅니다.
+화면 속에 살면서 마우스 포인터를 따라다니는 작은 반려동물.<br>고양이, 강아지, 카피바라, 돼지, 펭귄, 라쿤이 있고 성격도 저마다 다릅니다.
 
 [Tiếng Việt](../README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md)
 
-**[최신 버전 다운로드](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11
+**[최신 버전 다운로드](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux(시험판)
 
 [![다운로드](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![스타](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=%EC%8A%A4%ED%83%80&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
@@ -46,11 +46,23 @@
 
 <img src="demo-capybara.gif" alt="카피바라가 배를 드러낸 뒤 온천에 들어가는 모습">
 
-## 스무 마리 중에서 고르세요
+**돼지**는 코로 털실 뭉치를 밀어 굴리고 총총 따라갑니다. 쓰다듬으면 벌렁 누워 나지막이 꿀꿀거립니다.
 
-고양이 9종, 강아지 7종, 카피바라 4종이 있습니다.
+<img src="demo-pig.gif" alt="돼지가 배를 드러낸 뒤 털실 뭉치를 코로 미는 모습">
 
-<img src="pets-ko.png" alt="고양이 9종, 강아지 7종, 카피바라 4종" width="720">
+**펭귄**은 두 발로 뒤뚱뒤뚱 걷고, 급하면 배를 깔고 미끄러집니다. 눈덩이, 낚시찌, 얼음 구슬을 가지고 놀고, 쉴 때는 물고기를 입에 물고 앉아 있습니다.
+
+<img src="demo-penguin.gif" alt="펭귄이 눈덩이를 밀고, 앉아서 물고기를 물고 있는 모습">
+
+**라쿤**은 주운 물건을 좋아합니다. 구긴 종이, 유리구슬, 호두를 가지고 놀고, 쉴 때는 두 손으로 쿠키를 들고 조금씩 갉아 먹습니다.
+
+<img src="demo-raccoon.gif" alt="라쿤이 배를 드러내고, 구긴 종이를 덮치고, 앉아서 쿠키를 먹는 모습">
+
+## 스물여섯 마리 중에서 고르세요
+
+고양이 9종, 강아지 7종, 카피바라 4종, 돼지 4종, 그리고 펭귄과 라쿤이 한 마리씩 있습니다.
+
+<img src="pets-ko.png" alt="고양이 9종, 강아지 7종, 카피바라 4종, 돼지 4종, 펭귄과 라쿤 한 마리씩" width="720">
 
 어떤 동물에게든 이름을 지어 줄 수 있습니다. **이름 표시**를 켜면 가만히 서 있을 때 가끔 머리 위에 이름표가 나타납니다. 고양이는 양쪽 눈 색을 따로 고를 수 있습니다.
 
@@ -60,8 +72,9 @@
 |---|---|---|
 | macOS | `pet-cursor-<버전>-macos.dmg` | macOS 11 이상, Apple Silicon 또는 Intel |
 | Windows | `pet-cursor-<버전>-windows.exe` | Windows 10 또는 11, 64비트 |
+| Linux(시험판) | `pet-cursor-<버전>-linux.tar.gz`, ARM64 컴퓨터는 `pet-cursor-<버전>-linux-arm64.tar.gz` | X11, KDE Plasma 또는 GNOME 45 이상 |
 
-두 파일 모두 [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) 페이지에 있습니다. 아직 게시자 서명이 없는 앱이라 처음 열 때 운영체제가 경고를 띄웁니다. 아래 순서대로 한 번만 허용하면 됩니다.
+파일은 모두 [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) 페이지에 있습니다. 아직 게시자 서명이 없는 앱이라 처음 열 때 macOS와 Windows가 경고를 띄웁니다. 아래 순서대로 한 번만 허용하면 됩니다.
 
 ### 안전하게 다운로드하기
 
@@ -81,6 +94,12 @@ macOS: 파일이 있는 폴더에서 터미널을 엽니다.
 shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
+Linux: 파일이 있는 폴더에서 터미널을 엽니다.
+
+```sh
+sha256sum pet-cursor-*-linux*.tar.gz
+```
+
 값이 다르면 파일을 열지 말고 [알려 주세요](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
 
 Pet Cursor는 무료입니다. 앱 안의 후원 코드를 스캔하면 받는 사람은 반드시 **HOANG DONG VINH**이어야 합니다. Ko-fi 페이지는 [ko-fi.com/vinhhd227](https://ko-fi.com/vinhhd227) 하나뿐입니다. 다른 이름이 보이면 송금하지 마세요.
@@ -96,9 +115,19 @@ Pet Cursor는 무료입니다. 앱 안의 후원 코드를 스캔하면 받는 �
 1. `.exe` 파일을 실행합니다. 설치할 필요가 없습니다.
 2. "Windows의 PC 보호" 창이 나오면 **추가 정보**, **실행**을 차례로 클릭합니다.
 
+### Linux(시험판)
+
+이 버전은 가상 머신에서만 시험했고 실제 Linux 컴퓨터에서는 아직 돌려 보지 못해 문제가 있을 수 있습니다. 써 보셨다면 잘 되더라도 [어땠는지 알려 주세요](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
+
+1. `.tar.gz` 파일의 압축을 풀고 `pet-cursor`를 두 번 클릭합니다. 따로 설치할 것은 없습니다. 앱 메뉴에 넣으려면 `./them-vao-menu.sh`를 실행하세요.
+2. X11과 KDE Plasma에서는 바로 마우스를 따라다닙니다. Wayland를 쓰는 GNOME에서는 **설정… → 앱**에서 **포인터 보기** 옆의 **켜기**를 클릭한 다음, 로그아웃했다가 다시 로그인하세요.
+3. 시스템 트레이에 동물 얼굴이 보이지 않으면 앱을 한 번 더 여세요. 설정 창이 나타납니다.
+
+Sway, Hyprland 같은 다른 Wayland 환경에서는 마우스가 XWayland로 실행되는 앱 위에 있을 때만 동물이 포인터를 볼 수 있습니다.
+
 ## 설정
 
-기본 창은 없습니다. 메뉴 막대(macOS)나 시계 옆 시스템 트레이(Windows)에 있는 동물 얼굴을 클릭하고 **설정…** 을 고르세요. **동물** 탭에서는 종류, 이름, 크기, 테두리, 눈 색을, **행동** 탭에서는 마우스를 따라오는 정도, 장난감, 소리를 바꿀 수 있습니다. **앱** 탭에는 언어, **컴퓨터를 켤 때 실행**, 업데이트 버튼이 있습니다.
+기본 창은 없습니다. 메뉴 막대(macOS)나 시스템 트레이(Windows, Linux)에 있는 동물 얼굴을 클릭하고 **설정…** 을 고르세요. **동물** 탭에서는 종류, 이름, 크기, 테두리, 눈 색을, **행동** 탭에서는 마우스를 따라오는 정도, 장난감, 소리를 바꿀 수 있습니다. **앱** 탭에는 언어, **컴퓨터를 켤 때 실행**, 업데이트 버튼이 있습니다.
 
 앱은 베트남어, 영어, 중국어 간체, 일본어, 한국어, 스페인어를 지원합니다. 처음 열면 컴퓨터의 언어를 따릅니다.
 
@@ -118,8 +147,8 @@ Pet Cursor는 무료입니다. 앱 안의 후원 코드를 스캔하면 받는 �
 
 설정 창의 **버그 신고**를 클릭하거나 [새 issue를 열어](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose) 주세요. 양식은 베트남어이지만 한국어나 영어로 써도 됩니다. 다음 내용을 적어 주시면 도움이 됩니다.
 
-- 앱 버전. 설정 창의 제목 표시줄에 "Pet Cursor 0.3.0"처럼 나옵니다.
-- 운영체제와 버전. 예: Windows 11, macOS 15.
+- 앱 버전. 설정 창의 제목 표시줄에 "Pet Cursor 0.6.0"처럼 나옵니다.
+- 운영체제와 버전. 예: Windows 11, macOS 15. Linux라면 데스크톱 환경도 적어 주세요. 예: Ubuntu 26.04, GNOME.
 - 무엇을 하다가 생긴 문제인지, 다시 일어나는지.
 - 위치나 크기 문제라면 모니터 수와 배율.
 - 있다면 스크린샷이나 화면 녹화.
