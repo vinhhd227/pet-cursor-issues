@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Đếm lượt tải app rồi ghi vào nhánh `thong-ke`, cho huy hiệu trong README đọc.
-# Chỉ đếm tệp cài (.exe, .zip, .dmg); bỏ latest.txt, vì đó là app hỏi bản mới chứ không phải người tải.
+# Chỉ đếm tệp cài (.exe, .zip, .dmg, .tar.gz); bỏ latest.txt, vì đó là app hỏi bản mới chứ không phải người tải.
 # Mỗi tệp giữ con số lớn nhất từng thấy, nên gỡ một bản cũ thì tổng không tụt.
 set -euo pipefail
 repo=${GITHUB_REPOSITORY:?}
@@ -20,7 +20,7 @@ else
 fi
 
 gh api --paginate "repos/$repo/releases" \
-    --jq '.[].assets[] | select(.name | test("^pet-cursor-.*[.](exe|zip|dmg)$")) | {(.name): .download_count}' > "$tam/moi.json"
+    --jq '.[].assets[] | select(.name | test("^pet-cursor-.*[.](exe|zip|dmg|tar[.]gz)$")) | {(.name): .download_count}' > "$tam/moi.json"
 
 jq -S -n --argjson goc "$goc" --slurpfile cu "$tam/cu.json" --slurpfile moi "$tam/moi.json" '
     reduce ([$goc] + $cu + $moi | .[] | to_entries[]) as $e ({}; .[$e.key] = ([.[$e.key] // 0, $e.value] | max))
