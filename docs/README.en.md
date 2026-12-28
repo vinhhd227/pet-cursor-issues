@@ -34,6 +34,14 @@ Use your mouse as you always do. The pet keeps up and reacts to whatever you are
 
 You can also hide the arrow and let the pet be the pointer, clicking with its front paw. It saves its tricks for when you are not typing.
 
+## Laser pointer
+
+Want to tease your pet without it covering what you click? Turn on **Laser pointer** in **Settings… → Behaviour**. The arrow becomes a glowing red dot. Wherever the dot goes, your pet chases it and stops beside it. The centre of the dot is where you click.
+
+<img src="demo-laser.gif" alt="A cat chases a red laser dot and stops beside it">
+
+When the pet is the pointer, the dot at its paw can be a laser too. KDE Plasma on Wayland does not let apps hide the real arrow yet, so there you will see both the arrow and the dot.
+
 ## Every species has its ways
 
 **Cats** stalk a ball of yarn, wiggle, then pounce. They purr when petted.
@@ -127,7 +135,7 @@ On Sway, Hyprland and other Wayland desktops, the pet only sees the pointer whil
 
 ## Settings
 
-There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, name, size, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
+There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, name, size, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, the style of pointer, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
 
 The app speaks Vietnamese, English, Simplified Chinese, Japanese, Korean and Spanish. The first time you open it, it follows your system language.
 

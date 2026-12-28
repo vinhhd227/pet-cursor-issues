@@ -34,6 +34,14 @@ Usa el ratón como siempre. La mascota te sigue y reacciona a lo que haces.
 
 También puedes ocultar la flecha y dejar que la mascota sea el puntero: hará clic con la pata delantera. Mientras escribes, no hace trucos.
 
+## Puntero láser
+
+¿Quieres jugar con tu mascota sin que tape el sitio donde haces clic? Activa **Puntero láser** en **Ajustes… → Conducta**. La flecha se convierte en un punto rojo brillante: allá donde va, tu mascota lo persigue y se queda a su lado. El centro del punto es donde haces clic.
+
+<img src="demo-laser.gif" alt="Un gato persigue un punto láser rojo y se queda a su lado">
+
+Cuando la mascota es el puntero, el punto junto a su pata también puede ser láser. KDE Plasma con Wayland todavía no deja que las aplicaciones oculten la flecha real, así que allí verás la flecha y el punto a la vez.
+
 ## Cada especie, a su manera
 
 **Los gatos** acechan el ovillo, menean el trasero y saltan sobre él. Si los acaricias, ronronean.
@@ -127,7 +135,7 @@ En Sway, Hyprland y otros entornos Wayland, la mascota solo ve el puntero cuando
 
 ## Ajustes
 
-No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
+No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, el tipo de puntero, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
 
 La aplicación está en vietnamita, inglés, chino simplificado, japonés, coreano y español. La primera vez que la abres, usa el idioma de tu sistema.
 
