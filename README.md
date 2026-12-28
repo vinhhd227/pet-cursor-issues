@@ -58,7 +58,7 @@ Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng th�
 
 | Hệ điều hành | Tệp | Yêu cầu |
 |---|---|---|
-| macOS | `pet-cursor-<phiên bản>-macos.zip` | macOS 11 trở lên, máy Apple Silicon hoặc Intel |
+| macOS | `pet-cursor-<phiên bản>-macos.dmg` | macOS 11 trở lên, máy Apple Silicon hoặc Intel |
 | Windows | `pet-cursor-<phiên bản>-windows.exe` | Windows 10 hoặc 11, 64 bit |
 
 Cả hai tệp nằm ở trang [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). App chưa có chữ ký của nhà phát hành, nên lần mở đầu hệ điều hành sẽ cảnh báo. Bạn chỉ phải cho phép một lần, theo các bước dưới đây.
@@ -78,7 +78,7 @@ Windows, mở PowerShell trong thư mục chứa tệp:
 macOS, mở Terminal trong thư mục chứa tệp:
 
 ```sh
-shasum -a 256 pet-cursor-*-macos.zip
+shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
 Mã khác nhau thì đừng mở tệp, và [báo cho tôi](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
@@ -87,7 +87,7 @@ Pet Cursor miễn phí. Nếu bạn quét mã ủng hộ trong app, tên ngườ
 
 ### macOS
 
-1. Giải nén tệp zip, kéo `Pet Cursor.app` vào thư mục Ứng dụng.
+1. Mở tệp `.dmg` vừa tải, kéo Pet Cursor vào thư mục Applications ở ngay bên cạnh.
 2. Mở app. macOS sẽ chặn lại, bạn đóng thông báo đó đi.
 3. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới rồi bấm **Vẫn mở** cạnh dòng nhắc tới Pet Cursor.
 

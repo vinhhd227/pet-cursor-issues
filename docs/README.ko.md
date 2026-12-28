@@ -58,7 +58,7 @@
 
 | 운영체제 | 파일 | 요구 사항 |
 |---|---|---|
-| macOS | `pet-cursor-<버전>-macos.zip` | macOS 11 이상, Apple Silicon 또는 Intel |
+| macOS | `pet-cursor-<버전>-macos.dmg` | macOS 11 이상, Apple Silicon 또는 Intel |
 | Windows | `pet-cursor-<버전>-windows.exe` | Windows 10 또는 11, 64비트 |
 
 두 파일 모두 [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) 페이지에 있습니다. 아직 게시자 서명이 없는 앱이라 처음 열 때 운영체제가 경고를 띄웁니다. 아래 순서대로 한 번만 허용하면 됩니다.
@@ -78,7 +78,7 @@ Windows: 파일이 있는 폴더에서 PowerShell을 엽니다.
 macOS: 파일이 있는 폴더에서 터미널을 엽니다.
 
 ```sh
-shasum -a 256 pet-cursor-*-macos.zip
+shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
 값이 다르면 파일을 열지 말고 [알려 주세요](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
@@ -87,7 +87,7 @@ Pet Cursor는 무료입니다. 앱 안의 후원 코드를 스캔하면 받는 �
 
 ### macOS
 
-1. zip 파일의 압축을 풀고 `Pet Cursor.app`을 응용 프로그램 폴더로 옮깁니다.
+1. `.dmg` 파일을 열고 Pet Cursor를 옆에 있는 Applications 폴더로 드래그합니다.
 2. 앱을 엽니다. macOS가 차단하면 메시지를 닫습니다.
 3. **시스템 설정 → 개인정보 보호 및 보안**에서 아래로 내려가, Pet Cursor 안내 옆의 **그래도 열기**를 클릭합니다.
 

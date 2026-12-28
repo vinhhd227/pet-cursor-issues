@@ -58,7 +58,7 @@ Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en 
 
 | Sistema | Archivo | Requisitos |
 |---|---|---|
-| macOS | `pet-cursor-<versión>-macos.zip` | macOS 11 o posterior, Apple Silicon o Intel |
+| macOS | `pet-cursor-<versión>-macos.dmg` | macOS 11 o posterior, Apple Silicon o Intel |
 | Windows | `pet-cursor-<versión>-windows.exe` | Windows 10 u 11, 64 bits |
 
 Ambos archivos están en la página de [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest). La aplicación todavía no lleva la firma de un editor registrado, así que el sistema te avisará la primera vez que la abras. Solo tienes que permitirla una vez, con estos pasos.
@@ -78,7 +78,7 @@ Windows, en PowerShell, desde la carpeta del archivo:
 macOS, en Terminal, desde la carpeta del archivo:
 
 ```sh
-shasum -a 256 pet-cursor-*-macos.zip
+shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
 Si no coinciden, no abras el archivo y [avísame](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
@@ -87,7 +87,7 @@ Pet Cursor es gratis. Si escaneas el código de apoyo de la aplicación, el dest
 
 ### macOS
 
-1. Descomprime el archivo zip y arrastra `Pet Cursor.app` a la carpeta Aplicaciones.
+1. Abre el archivo `.dmg` y arrastra Pet Cursor a la carpeta Applications que aparece al lado.
 2. Abre la aplicación. macOS la bloqueará; cierra el mensaje.
 3. Ve a **Ajustes del Sistema → Privacidad y seguridad**, baja y haz clic en **Abrir igualmente** junto al aviso sobre Pet Cursor.
 

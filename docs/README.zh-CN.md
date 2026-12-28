@@ -58,7 +58,7 @@
 
 | 系统 | 文件 | 要求 |
 |---|---|---|
-| macOS | `pet-cursor-<版本号>-macos.zip` | macOS 11 或更高版本，Apple 芯片或 Intel |
+| macOS | `pet-cursor-<版本号>-macos.dmg` | macOS 11 或更高版本，Apple 芯片或 Intel |
 | Windows | `pet-cursor-<版本号>-windows.exe` | Windows 10 或 11，64 位 |
 
 两个文件都在 [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) 页面。应用目前还没有发行者签名，所以第一次打开时系统会发出警告。按下面的步骤允许一次即可。
@@ -78,7 +78,7 @@ Windows：在文件所在的文件夹中打开 PowerShell：
 macOS：在文件所在的文件夹中打开“终端”：
 
 ```sh
-shasum -a 256 pet-cursor-*-macos.zip
+shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
 如果不一致，请不要打开该文件，并[告诉我](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。
@@ -87,7 +87,7 @@ Pet Cursor 是免费的。如果你扫描应用内的赞助二维码，收款人
 
 ### macOS
 
-1. 解压 zip 文件，把 `Pet Cursor.app` 拖到“应用程序”文件夹。
+1. 打开 `.dmg` 文件，把 Pet Cursor 拖到旁边的 Applications 文件夹。
 2. 打开应用。macOS 会阻止它，关闭提示即可。
 3. 前往**系统设置 → 隐私与安全性**，向下滚动，在 Pet Cursor 的提示旁点击**仍要打开**。
 

@@ -58,7 +58,7 @@
 
 | OS | ファイル | 動作環境 |
 |---|---|---|
-| macOS | `pet-cursor-<バージョン>-macos.zip` | macOS 11 以降、Apple シリコンまたは Intel |
+| macOS | `pet-cursor-<バージョン>-macos.dmg` | macOS 11 以降、Apple シリコンまたは Intel |
 | Windows | `pet-cursor-<バージョン>-windows.exe` | Windows 10 または 11、64 ビット |
 
 どちらのファイルも [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) ページにあります。アプリにはまだ発行元の署名がないため、初めて開くときに OS の警告が出ます。次の手順で一度許可すれば、あとは普通に開けます。
@@ -78,7 +78,7 @@ Windows：ファイルのあるフォルダーで PowerShell を開きます。
 macOS：ファイルのあるフォルダでターミナルを開きます。
 
 ```sh
-shasum -a 256 pet-cursor-*-macos.zip
+shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
 値が違う場合はファイルを開かず、[お知らせください](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose)。
@@ -87,7 +87,7 @@ Pet Cursor は無料です。アプリ内の応援用コードを読み取った
 
 ### macOS
 
-1. zip ファイルを展開し、`Pet Cursor.app` を「アプリケーション」フォルダへドラッグします。
+1. `.dmg` ファイルを開き、Pet Cursor を隣の「Applications」フォルダへドラッグします。
 2. アプリを開きます。macOS にブロックされるので、メッセージを閉じます。
 3. **システム設定 → プライバシーとセキュリティ**を開き、下へスクロールして、Pet Cursor の表示の横にある**このまま開く**をクリックします。
 

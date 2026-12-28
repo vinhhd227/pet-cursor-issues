@@ -58,7 +58,7 @@ You can name any of them. Turn on **Show name** and a name tag appears above its
 
 | System | File | Requires |
 |---|---|---|
-| macOS | `pet-cursor-<version>-macos.zip` | macOS 11 or later, Apple Silicon or Intel |
+| macOS | `pet-cursor-<version>-macos.dmg` | macOS 11 or later, Apple Silicon or Intel |
 | Windows | `pet-cursor-<version>-windows.exe` | Windows 10 or 11, 64-bit |
 
 Both files are on the [Releases](https://github.com/vinhhd227/pet-cursor-issues/releases/latest) page. The app is not signed by a registered publisher yet, so your system will warn you the first time you open it. You only need to allow it once, as described below.
@@ -78,7 +78,7 @@ Windows, in PowerShell, from the folder that holds the file:
 macOS, in Terminal, from the folder that holds the file:
 
 ```sh
-shasum -a 256 pet-cursor-*-macos.zip
+shasum -a 256 pet-cursor-*-macos.dmg
 ```
 
 If they differ, do not open the file, and [let me know](https://github.com/vinhhd227/pet-cursor-issues/issues/new/choose).
@@ -87,7 +87,7 @@ Pet Cursor is free. If you scan the support code in the app, the recipient must 
 
 ### macOS
 
-1. Unzip the file and drag `Pet Cursor.app` into your Applications folder.
+1. Open the `.dmg` file and drag Pet Cursor into the Applications folder next to it.
 2. Open the app. macOS will block it, so dismiss the message.
 3. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to the note about Pet Cursor.
 
