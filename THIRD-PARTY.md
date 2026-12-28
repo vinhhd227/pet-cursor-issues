@@ -2,9 +2,9 @@
 
 *Third-party software in Pet Cursor*
 
-Pet Cursor có dùng các phần dưới đây. Chúng thuộc về tác giả của chúng và theo giấy phép riêng, không theo [Điều khoản sử dụng Pet Cursor](https://github.com/vinhhd227/pet-cursor-issues/blob/main/LICENSE.md). Danh sách này soát lần cuối ở bản 0.4.0.
+Pet Cursor có dùng các phần dưới đây. Chúng thuộc về tác giả của chúng và theo giấy phép riêng, không theo [Điều khoản sử dụng Pet Cursor](https://github.com/vinhhd227/pet-cursor-issues/blob/main/LICENSE.md). Danh sách này soát lần cuối ở bản 0.5.0.
 
-*Pet Cursor includes the components below. They belong to their authors and are covered by their own licences, not by the [Pet Cursor terms of use](https://github.com/vinhhd227/pet-cursor-issues/blob/main/LICENSE.md). This list was last checked against version 0.4.0.*
+*Pet Cursor includes the components below. They belong to their authors and are covered by their own licences, not by the [Pet Cursor terms of use](https://github.com/vinhhd227/pet-cursor-issues/blob/main/LICENSE.md). This list was last checked against version 0.5.0.*
 
 | Phần / Component | Bản / Build | Giấy phép / Licence |
 |---|---|---|
