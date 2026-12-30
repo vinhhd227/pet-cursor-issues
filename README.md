@@ -44,9 +44,9 @@ Khi con vật làm con trỏ, chấm ở chân nó cũng đổi sang kiểu lase
 
 ## Mỗi loài một nết
 
-**Mèo** rình cuộn len, lắc mông lấy đà rồi vồ. Được vuốt thì gừ gừ.
+**Mèo** rình cuộn len, lắc mông lấy đà rồi vồ. Được vuốt thì gừ gừ. Riêng **Ragdoll** thì mềm oặt đổ kềnh ra, đang nằm vẫn ngóc đầu nhìn theo chuột.
 
-**Chó** ngoạm quả bóng bạn ném, mang về tận chỗ con trỏ rồi rủ ném tiếp.
+**Chó** ngoạm quả bóng bạn ném, mang về tận chỗ con trỏ rồi rủ ném tiếp. **Border Collie** không vội ngoạm: nó đoán chỗ bóng dừng, vòng ra sau rồi lùa về. **Corgi** thì hay quay lưng lại lắc mông, ngủ nằm bẹp duỗi hai chân sau.
 
 <img src="docs/demo-dog.gif" alt="Chó ngoạm bóng mang về">
 
@@ -66,13 +66,19 @@ Khi con vật làm con trỏ, chấm ở chân nó cũng đổi sang kiểu lase
 
 <img src="docs/demo-raccoon.gif" alt="Gấu mèo phơi bụng, vồ giấy vo viên rồi ngồi gặm bánh quy">
 
-## Hai mươi sáu con để chọn
+## Hai mươi chín con để chọn
 
-Chín loại mèo, bảy loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo.
+Mười loại mèo, chín loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo.
 
-<img src="docs/pets.png" alt="Chín loại mèo, bảy loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo" width="720">
+<img src="docs/pets.png" alt="Mười loại mèo, chín loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo" width="720">
 
 Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu riêng cho từng mắt.
+
+## Năm kiểu vẽ
+
+Con nào cũng có năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh và pixel. Đổi ở **Cài đặt… → Con vật → Kiểu vẽ**. Chọn Pixel thì đồ chơi cũng thành ô vuông.
+
+<img src="docs/styles.png" alt="Ragdoll, Border Collie và Corgi ở năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh, pixel" width="720">
 
 ## Tải về
 
@@ -135,7 +141,7 @@ Trên Sway, Hyprland và các môi trường Wayland khác, con vật chỉ th�
 
 ## Cài đặt
 
-App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống (Windows, Linux), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, tên, cỡ, màu viền và màu mắt. Thẻ **Hành vi** để chỉnh mức bám theo chuột, kiểu con trỏ, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
+App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống (Windows, Linux), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, tên, cỡ, kiểu vẽ, màu viền và màu mắt. Thẻ **Hành vi** để chỉnh mức bám theo chuột, kiểu con trỏ, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
 
 App có tiếng Việt, Anh, Trung (giản thể), Nhật, Hàn và Tây Ban Nha. Lần đầu mở, nó theo ngôn ngữ của máy.
 

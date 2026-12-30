@@ -44,9 +44,9 @@ When the pet is the pointer, the dot at its paw can be a laser too. KDE Plasma o
 
 ## Every species has its ways
 
-**Cats** stalk a ball of yarn, wiggle, then pounce. They purr when petted.
+**Cats** stalk a ball of yarn, wiggle, then pounce. They purr when petted. The **Ragdoll** goes limp and flops over instead, and lifts its head to watch the pointer while it lies down.
 
-**Dogs** fetch the ball you throw, drop it right by the pointer and ask for another go.
+**Dogs** fetch the ball you throw, drop it right by the pointer and ask for another go. The **Border Collie** herds it instead: it guesses where the ball will stop, circles behind and brings it back. The **Corgi** likes to turn around and wiggle its rump, and naps flat out with its back legs stretched behind.
 
 <img src="demo-dog.gif" alt="A dog fetches a ball">
 
@@ -66,13 +66,19 @@ When the pet is the pointer, the dot at its paw can be a laser too. KDE Plasma o
 
 <img src="demo-raccoon.gif" alt="A raccoon shows its belly, pounces on crumpled paper, then nibbles a cookie">
 
-## Twenty-six pets to choose from
+## Twenty-nine pets to choose from
 
-Nine cats, seven dogs, four capybaras, four pigs, a penguin and a raccoon.
+Ten cats, nine dogs, four capybaras, four pigs, a penguin and a raccoon.
 
-<img src="pets-en.png" alt="Nine cats, seven dogs, four capybaras, four pigs, a penguin and a raccoon" width="720">
+<img src="pets-en.png" alt="Ten cats, nine dogs, four capybaras, four pigs, a penguin and a raccoon" width="720">
 
 You can name any of them. Turn on **Show name** and a name tag appears above its head now and then while it stands still. For cats, you can even pick a colour for each eye.
+
+## Five art styles
+
+Every pet comes in five art styles: soft, anime, line art, comic and pixel art. Switch in **Settings… → Pet → Art style**. With pixel art, the toys turn into little squares too.
+
+<img src="styles-en.png" alt="A Ragdoll, a Border Collie and a Corgi in five art styles: soft, anime, line art, comic and pixel art" width="720">
 
 ## Download
 
@@ -135,7 +141,7 @@ On Sway, Hyprland and other Wayland desktops, the pet only sees the pointer whil
 
 ## Settings
 
-There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, name, size, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, the style of pointer, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
+There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, name, size, art style, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, the style of pointer, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
 
 The app speaks Vietnamese, English, Simplified Chinese, Japanese, Korean and Spanish. The first time you open it, it follows your system language.
 

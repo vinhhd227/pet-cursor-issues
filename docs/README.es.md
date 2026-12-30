@@ -44,9 +44,9 @@ Cuando la mascota es el puntero, el punto junto a su pata también puede ser lá
 
 ## Cada especie, a su manera
 
-**Los gatos** acechan el ovillo, menean el trasero y saltan sobre él. Si los acaricias, ronronean.
+**Los gatos** acechan el ovillo, menean el trasero y saltan sobre él. Si los acaricias, ronronean. El **Ragdoll**, en cambio, se deja caer panza arriba y, tumbado, levanta la cabeza para seguir el puntero con la mirada.
 
-**Los perros** traen la pelota que lanzas hasta el puntero y te piden que la lances otra vez.
+**Los perros** traen la pelota que lanzas hasta el puntero y te piden que la lances otra vez. El **Border Collie** prefiere pastorearla: adivina dónde se parará, la rodea por detrás y la trae de vuelta. Al **Corgi** le gusta darse la vuelta y menear el trasero, y duerme tumbado con las patas traseras estiradas.
 
 <img src="demo-dog.gif" alt="Un perro trae la pelota">
 
@@ -66,13 +66,19 @@ Cuando la mascota es el puntero, el punto junto a su pata también puede ser lá
 
 <img src="demo-raccoon.gif" alt="Un mapache enseña la panza, salta sobre un papel arrugado y luego mordisquea una galleta">
 
-## Veintiséis mascotas para elegir
+## Veintinueve mascotas para elegir
 
-Nueve gatos, siete perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache.
+Diez gatos, nueve perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache.
 
-<img src="pets-es.png" alt="Nueve gatos, siete perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache" width="720">
+<img src="pets-es.png" alt="Diez gatos, nueve perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache" width="720">
 
 Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en cuando aparece una etiqueta sobre su cabeza mientras está quieta. En los gatos, incluso puedes elegir el color de cada ojo.
+
+## Cinco estilos de dibujo
+
+Todas las mascotas tienen cinco estilos: suave, anime, trazo, cómic y píxel. Cámbialo en **Ajustes… → Mascota → Estilo de dibujo**. Con el estilo píxel, los juguetes también se vuelven cuadraditos.
+
+<img src="styles-es.png" alt="Un Ragdoll, un Border Collie y un Corgi en cinco estilos: suave, anime, trazo, cómic y píxel" width="720">
 
 ## Descarga
 
@@ -135,7 +141,7 @@ En Sway, Hyprland y otros entornos Wayland, la mascota solo ve el puntero cuando
 
 ## Ajustes
 
-No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, el tipo de puntero, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
+No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el estilo de dibujo, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, el tipo de puntero, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
 
 La aplicación está en vietnamita, inglés, chino simplificado, japonés, coreano y español. La primera vez que la abres, usa el idioma de tu sistema.
 
