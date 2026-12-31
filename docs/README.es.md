@@ -29,8 +29,8 @@ Usa el ratón como siempre. La mascota te sigue y reacciona a lo que haces.
 | Usas la rueda | Se hace una bola y rueda |
 | Agitas el ratón con suavidad | Se detiene a disfrutar de las caricias |
 | Lo sacudes con fuerza | Se marea y cae patas arriba |
-| Cambias el volumen | Suelta un sonido |
-| Dejas quieto el ratón | Se sienta a descansar y, al rato, se duerme |
+| Cambias el volumen | Suelta un sonido. A veces los gatos ponen cara de meme |
+| Dejas quieto el ratón | Se sienta a descansar y, al rato, se duerme. Los gatos a veces se lavan la cara |
 
 También puedes ocultar la flecha y dejar que la mascota sea el puntero: hará clic con la pata delantera. Mientras escribes, no hace trucos.
 
@@ -44,7 +44,7 @@ Cuando la mascota es el puntero, el punto junto a su pata también puede ser lá
 
 ## Cada especie, a su manera
 
-**Los gatos** acechan el ovillo, menean el trasero y saltan sobre él. Si los acaricias, ronronean. El **Ragdoll**, en cambio, se deja caer panza arriba y, tumbado, levanta la cabeza para seguir el puntero con la mirada.
+**Los gatos** acechan el ovillo, menean el trasero y saltan sobre él. Si los acaricias, ronronean. El **Ragdoll**, en cambio, se deja caer panza arriba y, tumbado, levanta la cabeza para seguir el puntero con la mirada. Sus pupilas se agrandan cuando cazan y se cierran en una rendija cuando se relajan.
 
 **Los perros** traen la pelota que lanzas hasta el puntero y te piden que la lances otra vez. El **Border Collie** prefiere pastorearla: adivina dónde se parará, la rodea por detrás y la trae de vuelta. Al **Corgi** le gusta darse la vuelta y menear el trasero, y duerme tumbado con las patas traseras estiradas.
 
@@ -66,19 +66,23 @@ Cuando la mascota es el puntero, el punto junto a su pata también puede ser lá
 
 <img src="demo-raccoon.gif" alt="Un mapache enseña la panza, salta sobre un papel arrugado y luego mordisquea una galleta">
 
-## Veintinueve mascotas para elegir
+## Veinticinco razas para elegir
 
-Diez gatos, nueve perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache.
+Diez razas de gato, nueve de perro y tres de cerdo, además de un capibara, un pingüino y un mapache. Muchas tienen varios pelajes: 55 mascotas en total, 37 de ellas gatos.
 
-<img src="pets-es.png" alt="Diez gatos, nueve perros, cuatro capibaras, cuatro cerdos, un pingüino y un mapache" width="720">
+<img src="pets-es.png" alt="Diez razas de gato, nueve de perro, tres de cerdo, un capibara, un pingüino y un mapache" width="720">
 
 Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en cuando aparece una etiqueta sobre su cabeza mientras está quieta. En los gatos, incluso puedes elegir el color de cada ojo.
 
+## Crea tu propio gato
+
+La pestaña **Forma** muestra las partes como la pantalla de equipo de un videojuego: cara, orejas, ojos, boca, cuerpo, patas, cola, pelo y accesorios. Haz clic en una casilla y el gato gira para enseñar mejor esa parte; elige un tipo y cambia al momento. Arrastra el gato para verlo por todos lados. Cada raza recuerda su forma, y siempre puedes volver a la original.
+
 ## Cinco estilos de dibujo
 
-Todas las mascotas tienen cinco estilos: suave, anime, trazo, cómic y píxel. Cámbialo en **Ajustes… → Mascota → Estilo de dibujo**. Con el estilo píxel, los juguetes también se vuelven cuadraditos.
+Todas las mascotas tienen cinco estilos: suave, anime, trazo, cómic y píxel. Cámbialo en **Ajustes… → Mascota → Estilo de dibujo**; en los gatos está en la pestaña **Forma**. Con el estilo píxel, los juguetes también se vuelven cuadraditos.
 
-<img src="styles-es.png" alt="Un Ragdoll, un Border Collie y un Corgi en cinco estilos: suave, anime, trazo, cómic y píxel" width="720">
+<img src="styles-es.png" alt="Un Sphynx, un Ragdoll y un Border Collie en cinco estilos: suave, anime, trazo, cómic y píxel" width="720">
 
 ## Descarga
 
@@ -141,7 +145,7 @@ En Sway, Hyprland y otros entornos Wayland, la mascota solo ve el puntero cuando
 
 ## Ajustes
 
-No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, el nombre, el tamaño, el estilo de dibujo, el borde y el color de los ojos. En **Conducta**, lo cerca que sigue al ratón, el tipo de puntero, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
+No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, la raza, el nombre, el tamaño y el borde. Los gatos tienen además la pestaña **Forma**, con sus partes, el pelaje, el color de los ojos y el estilo de dibujo; en las demás mascotas, el pelaje y el estilo están en **Mascota**. En **Conducta**, lo cerca que sigue al ratón, el tipo de puntero, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
 
 La aplicación está en vietnamita, inglés, chino simplificado, japonés, coreano y español. La primera vez que la abres, usa el idioma de tu sistema.
 

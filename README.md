@@ -29,8 +29,8 @@ Bạn cứ dùng chuột như thường. Con vật tự chạy theo và đáp l�
 | Cuộn | Cuộn tròn người lại mà lăn |
 | Lắc chuột nhẹ | Đứng lại tận hưởng như đang được vuốt ve |
 | Lắc chuột mạnh | Chóng mặt, ngã ngửa ra |
-| Đổi âm lượng | Kêu lên một tiếng |
-| Để yên chuột | Ngồi xuống nghỉ, lâu hơn nữa thì ngủ |
+| Đổi âm lượng | Kêu lên một tiếng. Mèo thi thoảng làm mặt meme |
+| Để yên chuột | Ngồi xuống nghỉ, lâu hơn nữa thì ngủ. Mèo có lúc rửa mặt |
 
 Bạn cũng có thể ẩn hẳn mũi tên và để con vật làm con trỏ, bấm bằng chân trước. Khi bạn đang gõ phím thì nó không bày trò.
 
@@ -44,7 +44,7 @@ Khi con vật làm con trỏ, chấm ở chân nó cũng đổi sang kiểu lase
 
 ## Mỗi loài một nết
 
-**Mèo** rình cuộn len, lắc mông lấy đà rồi vồ. Được vuốt thì gừ gừ. Riêng **Ragdoll** thì mềm oặt đổ kềnh ra, đang nằm vẫn ngóc đầu nhìn theo chuột.
+**Mèo** rình cuộn len, lắc mông lấy đà rồi vồ. Được vuốt thì gừ gừ. Riêng **Ragdoll** thì mềm oặt đổ kềnh ra, đang nằm vẫn ngóc đầu nhìn theo chuột. Đồng tử nở tròn lúc rình mồi, rồi khép dần thành khe khi thư thả.
 
 **Chó** ngoạm quả bóng bạn ném, mang về tận chỗ con trỏ rồi rủ ném tiếp. **Border Collie** không vội ngoạm: nó đoán chỗ bóng dừng, vòng ra sau rồi lùa về. **Corgi** thì hay quay lưng lại lắc mông, ngủ nằm bẹp duỗi hai chân sau.
 
@@ -66,19 +66,23 @@ Khi con vật làm con trỏ, chấm ở chân nó cũng đổi sang kiểu lase
 
 <img src="docs/demo-raccoon.gif" alt="Gấu mèo phơi bụng, vồ giấy vo viên rồi ngồi gặm bánh quy">
 
-## Hai mươi chín con để chọn
+## Hai mươi lăm giống để chọn
 
-Mười loại mèo, chín loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo.
+Mười giống mèo, chín giống chó, ba giống lợn, cùng capybara, cánh cụt và gấu mèo. Nhiều giống có vài bộ lông, tổng cộng 55 con: riêng mèo có 37.
 
-<img src="docs/pets.png" alt="Mười loại mèo, chín loại chó, bốn loại capybara, bốn loại lợn, một cánh cụt và một gấu mèo" width="720">
+<img src="docs/pets.png" alt="Mười giống mèo, chín giống chó, ba giống lợn, capybara, cánh cụt và gấu mèo" width="720">
 
 Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu riêng cho từng mắt.
 
+## Tự ghép con mèo của bạn
+
+Thẻ **Dáng** bày các bộ phận như màn trang bị trong game: mặt, tai, mắt, mồm, thân, chân, đuôi, lông và phụ kiện. Bấm một ô là con mèo xoay tới góc thấy rõ chỗ đó nhất, bấm kiểu nào nó đổi ngay. Kéo con mèo để xem mọi phía. Mỗi giống nhớ dáng riêng, đổi không ưng thì về lại dáng gốc.
+
 ## Năm kiểu vẽ
 
-Con nào cũng có năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh và pixel. Đổi ở **Cài đặt… → Con vật → Kiểu vẽ**. Chọn Pixel thì đồ chơi cũng thành ô vuông.
+Con nào cũng có năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh và pixel. Đổi ở **Cài đặt… → Con vật → Kiểu vẽ**, riêng mèo thì ở thẻ **Dáng**. Chọn Pixel thì đồ chơi cũng thành ô vuông.
 
-<img src="docs/styles.png" alt="Ragdoll, Border Collie và Corgi ở năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh, pixel" width="720">
+<img src="docs/styles.png" alt="Mèo Ai Cập, Ragdoll và Border Collie ở năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh, pixel" width="720">
 
 ## Tải về
 
@@ -141,7 +145,7 @@ Trên Sway, Hyprland và các môi trường Wayland khác, con vật chỉ th�
 
 ## Cài đặt
 
-App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống (Windows, Linux), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, tên, cỡ, kiểu vẽ, màu viền và màu mắt. Thẻ **Hành vi** để chỉnh mức bám theo chuột, kiểu con trỏ, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
+App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống (Windows, Linux), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, giống, tên, cỡ và màu viền. Mèo có thêm thẻ **Dáng** để đổi bộ phận, màu lông, màu mắt và kiểu vẽ; loài khác chọn bộ lông, kiểu vẽ ngay ở thẻ **Con vật**. Thẻ **Hành vi** để chỉnh mức bám theo chuột, kiểu con trỏ, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
 
 App có tiếng Việt, Anh, Trung (giản thể), Nhật, Hàn và Tây Ban Nha. Lần đầu mở, nó theo ngôn ngữ của máy.
 

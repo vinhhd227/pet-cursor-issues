@@ -29,8 +29,8 @@ Use your mouse as you always do. The pet keeps up and reacts to whatever you are
 | Scroll | Curls into a ball and rolls |
 | Wiggle the mouse gently | Stops to enjoy being petted |
 | Shake it hard | Gets dizzy and falls over |
-| Change the volume | Speaks up |
-| Leave the mouse alone | Sits down to rest, then falls asleep |
+| Change the volume | Speaks up. Now and then a cat pulls a meme face |
+| Leave the mouse alone | Sits down to rest, then falls asleep. Cats sometimes wash their face |
 
 You can also hide the arrow and let the pet be the pointer, clicking with its front paw. It saves its tricks for when you are not typing.
 
@@ -44,7 +44,7 @@ When the pet is the pointer, the dot at its paw can be a laser too. KDE Plasma o
 
 ## Every species has its ways
 
-**Cats** stalk a ball of yarn, wiggle, then pounce. They purr when petted. The **Ragdoll** goes limp and flops over instead, and lifts its head to watch the pointer while it lies down.
+**Cats** stalk a ball of yarn, wiggle, then pounce. They purr when petted. The **Ragdoll** goes limp and flops over instead, and lifts its head to watch the pointer while it lies down. Its pupils grow round when it hunts and narrow to slits when it relaxes.
 
 **Dogs** fetch the ball you throw, drop it right by the pointer and ask for another go. The **Border Collie** herds it instead: it guesses where the ball will stop, circles behind and brings it back. The **Corgi** likes to turn around and wiggle its rump, and naps flat out with its back legs stretched behind.
 
@@ -66,19 +66,23 @@ When the pet is the pointer, the dot at its paw can be a laser too. KDE Plasma o
 
 <img src="demo-raccoon.gif" alt="A raccoon shows its belly, pounces on crumpled paper, then nibbles a cookie">
 
-## Twenty-nine pets to choose from
+## Twenty-five breeds to choose from
 
-Ten cats, nine dogs, four capybaras, four pigs, a penguin and a raccoon.
+Ten cat breeds, nine dogs, three pigs, plus a capybara, a penguin and a raccoon. Many come in several coats, 55 pets in all: 37 of them are cats.
 
-<img src="pets-en.png" alt="Ten cats, nine dogs, four capybaras, four pigs, a penguin and a raccoon" width="720">
+<img src="pets-en.png" alt="Ten cat breeds, nine dogs, three pigs, a capybara, a penguin and a raccoon" width="720">
 
 You can name any of them. Turn on **Show name** and a name tag appears above its head now and then while it stands still. For cats, you can even pick a colour for each eye.
 
+## Build your own cat
+
+The **Shape** tab lays out the parts like an equipment screen in a game: face, ears, eyes, mouth, body, legs, tail, fur and accessories. Click a slot and the cat turns to show that part best; pick a kind and it changes at once. Drag the cat to see it from any side. Each breed remembers its own shape, and one click brings the original back.
+
 ## Five art styles
 
-Every pet comes in five art styles: soft, anime, line art, comic and pixel art. Switch in **Settings… → Pet → Art style**. With pixel art, the toys turn into little squares too.
+Every pet comes in five art styles: soft, anime, line art, comic and pixel art. Switch in **Settings… → Pet → Art style**; for cats it is in the **Shape** tab. With pixel art, the toys turn into little squares too.
 
-<img src="styles-en.png" alt="A Ragdoll, a Border Collie and a Corgi in five art styles: soft, anime, line art, comic and pixel art" width="720">
+<img src="styles-en.png" alt="A Sphynx, a Ragdoll and a Border Collie in five art styles: soft, anime, line art, comic and pixel art" width="720">
 
 ## Download
 
@@ -141,7 +145,7 @@ On Sway, Hyprland and other Wayland desktops, the pet only sees the pointer whil
 
 ## Settings
 
-There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, name, size, art style, outline and eye colours. The **Behaviour** tab sets how closely it follows the mouse, the style of pointer, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
+There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, breed, name, size and outline. Cats get an extra **Shape** tab for their parts, coat, eye colours and art style; other pets have the coat and art style in the **Pet** tab. The **Behaviour** tab sets how closely it follows the mouse, the style of pointer, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
 
 The app speaks Vietnamese, English, Simplified Chinese, Japanese, Korean and Spanish. The first time you open it, it follows your system language.
 
