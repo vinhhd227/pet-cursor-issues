@@ -30,7 +30,7 @@
   "pet-cursor-0.6.2-linux.tar.gz": 2,
   "pet-cursor-0.6.2-macos.dmg": 25,
   "pet-cursor-0.6.2-macos.zip": 9,
-  "pet-cursor-0.6.2-windows.exe": 112,
+  "pet-cursor-0.6.2-windows.exe": 113,
   "pet-cursor-0.7.0-linux-arm64.tar.gz": 2,
   "pet-cursor-0.7.0-linux.tar.gz": 2,
   "pet-cursor-0.7.0-macos.dmg": 2,
@@ -38,7 +38,12 @@
   "pet-cursor-0.7.0-windows.exe": 7,
   "pet-cursor-0.7.1-linux-arm64.tar.gz": 1,
   "pet-cursor-0.7.1-linux.tar.gz": 1,
-  "pet-cursor-0.7.1-macos.dmg": 2,
-  "pet-cursor-0.7.1-macos.zip": 3,
-  "pet-cursor-0.7.1-windows.exe": 8
+  "pet-cursor-0.7.1-macos.dmg": 3,
+  "pet-cursor-0.7.1-macos.zip": 4,
+  "pet-cursor-0.7.1-windows.exe": 31,
+  "pet-cursor-0.8.0-linux-arm64.tar.gz": 0,
+  "pet-cursor-0.8.0-linux.tar.gz": 0,
+  "pet-cursor-0.8.0-macos.dmg": 0,
+  "pet-cursor-0.8.0-macos.zip": 0,
+  "pet-cursor-0.8.0-windows.exe": 0
 }
