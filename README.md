@@ -8,7 +8,7 @@ Con vật nhỏ sống trên màn hình và chạy theo con trỏ chuột của 
 
 **Tiếng Việt** · [English](docs/README.en.md) · [简体中文](docs/README.zh-CN.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Español](docs/README.es.md)
 
-**[Tải bản mới nhất](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux (bản thử)
+**[Tải bản mới nhất](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · **[Chơi thử trên web](https://petcursor.vinhhd.dev/)** · macOS 11+ · Windows 10, 11 · Linux (bản thử)
 
 [![lượt tải](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![sao](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=sao&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 

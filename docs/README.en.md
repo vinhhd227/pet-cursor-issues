@@ -8,7 +8,7 @@ A tiny pet that lives on your screen and chases your mouse pointer.<br>Cats, dog
 
 [Tiếng Việt](../README.md) · **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
-**[Download the latest version](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · macOS 11+ · Windows 10, 11 · Linux (trial)
+**[Download the latest version](https://github.com/vinhhd227/pet-cursor-issues/releases/latest)** · **[Try it in your browser](https://petcursor.vinhhd.dev/en/)** · macOS 11+ · Windows 10, 11 · Linux (trial)
 
 [![downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvinhhd227%2Fpet-cursor-issues%2Fthong-ke%2Fhuy-hieu.json&label=downloads)](https://github.com/vinhhd227/pet-cursor-issues/releases) [![stars](https://img.shields.io/github/stars/vinhhd227/pet-cursor-issues?style=flat&label=stars&color=ffb35c)](https://github.com/vinhhd227/pet-cursor-issues/stargazers)
 
