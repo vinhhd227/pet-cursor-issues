@@ -66,21 +66,21 @@ Cuando la mascota es el puntero, el punto junto a su pata también puede ser lá
 
 <img src="demo-raccoon.gif" alt="Un mapache enseña la panza, salta sobre un papel arrugado y luego mordisquea una galleta">
 
-## Veinticinco razas para elegir
+## Treinta y cuatro razas para elegir
 
-Diez razas de gato, nueve de perro y tres de cerdo, además de un capibara, un pingüino y un mapache. Muchas tienen varios pelajes: 55 mascotas en total, 37 de ellas gatos.
+Diez razas de gato, dieciocho de perro y tres de cerdo, además de un capibara, un pingüino y un mapache. Muchas tienen varios pelajes: 94 mascotas en total, 37 gatos y 48 perros.
 
-<img src="pets-es.png" alt="Diez razas de gato, nueve de perro, tres de cerdo, un capibara, un pingüino y un mapache" width="720">
+<img src="pets-es.png" alt="Diez razas de gato, dieciocho de perro, tres de cerdo, un capibara, un pingüino y un mapache" width="720">
 
-Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en cuando aparece una etiqueta sobre su cabeza mientras está quieta. En los gatos, incluso puedes elegir el color de cada ojo.
+Puedes ponerle nombre a cualquiera. Si activas **Mostrar el nombre**, de vez en cuando aparece una etiqueta sobre su cabeza mientras está quieta. En los gatos y los perros, incluso puedes elegir el color de cada ojo.
 
-## Crea tu propio gato
+## Crea tu propio gato o perro
 
-La pestaña **Forma** muestra las partes como la pantalla de equipo de un videojuego: cara, orejas, ojos, boca, cuerpo, patas, cola, pelo y accesorios. Haz clic en una casilla y el gato gira para enseñar mejor esa parte; elige un tipo y cambia al momento. Arrastra el gato para verlo por todos lados. Cada raza recuerda su forma, y siempre puedes volver a la original.
+La pestaña **Forma** muestra las partes como la pantalla de equipo de un videojuego: cara, orejas, ojos, boca, cuerpo, patas, cola, pelo y accesorios. Haz clic en una casilla y la mascota gira para enseñar mejor esa parte; elige un tipo y cambia al momento. Arrastra la mascota para verla por todos lados. Cada raza recuerda su forma, y siempre puedes volver a la original.
 
 ## Cinco estilos de dibujo
 
-Todas las mascotas tienen cinco estilos: suave, anime, trazo, cómic y píxel. Cámbialo en **Ajustes… → Mascota → Estilo de dibujo**; en los gatos está en la pestaña **Forma**. Con el estilo píxel, los juguetes también se vuelven cuadraditos.
+Todas las mascotas tienen cinco estilos: suave, anime, trazo, cómic y píxel. Cámbialo en **Ajustes… → Mascota → Estilo de dibujo**; en los gatos y los perros está en la pestaña **Forma**. Con el estilo píxel, los juguetes también se vuelven cuadraditos.
 
 <img src="styles-es.png" alt="Un Sphynx, un Ragdoll y un Border Collie en cinco estilos: suave, anime, trazo, cómic y píxel" width="720">
 
@@ -145,7 +145,7 @@ En Sway, Hyprland y otros entornos Wayland, la mascota solo ve el puntero cuando
 
 ## Ajustes
 
-No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, la raza, el nombre, el tamaño y el borde. Los gatos tienen además la pestaña **Forma**, con sus partes, el pelaje, el color de los ojos y el estilo de dibujo; en las demás mascotas, el pelaje y el estilo están en **Mascota**. En **Conducta**, lo cerca que sigue al ratón, el tipo de puntero, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
+No hay ventana principal. Haz clic en la cara de la mascota, en la barra de menús (macOS) o en la bandeja del sistema (Windows, Linux), y elige **Ajustes…**. En la pestaña **Mascota** eliges la especie, la raza, el nombre, el tamaño y el borde. Los gatos y los perros tienen además la pestaña **Forma**, con sus partes, el pelaje, el color de los ojos y el estilo de dibujo; en las demás mascotas, el pelaje y el estilo están en **Mascota**. En **Conducta**, lo cerca que sigue al ratón, el tipo de puntero, los juguetes y los sonidos. En **Aplicación** están el idioma, **Abrir al iniciar el equipo** y el botón para actualizar.
 
 La aplicación está en vietnamita, inglés, chino simplificado, japonés, coreano y español. La primera vez que la abres, usa el idioma de tu sistema.
 

@@ -66,21 +66,21 @@ When the pet is the pointer, the dot at its paw can be a laser too. KDE Plasma o
 
 <img src="demo-raccoon.gif" alt="A raccoon shows its belly, pounces on crumpled paper, then nibbles a cookie">
 
-## Twenty-five breeds to choose from
+## Thirty-four breeds to choose from
 
-Ten cat breeds, nine dogs, three pigs, plus a capybara, a penguin and a raccoon. Many come in several coats, 55 pets in all: 37 of them are cats.
+Ten cat breeds, eighteen dogs, three pigs, plus a capybara, a penguin and a raccoon. Many come in several coats, 94 pets in all: 37 cats and 48 dogs.
 
-<img src="pets-en.png" alt="Ten cat breeds, nine dogs, three pigs, a capybara, a penguin and a raccoon" width="720">
+<img src="pets-en.png" alt="Ten cat breeds, eighteen dogs, three pigs, a capybara, a penguin and a raccoon" width="720">
 
-You can name any of them. Turn on **Show name** and a name tag appears above its head now and then while it stands still. For cats, you can even pick a colour for each eye.
+You can name any of them. Turn on **Show name** and a name tag appears above its head now and then while it stands still. For cats and dogs, you can even pick a colour for each eye.
 
-## Build your own cat
+## Build your own cat or dog
 
-The **Shape** tab lays out the parts like an equipment screen in a game: face, ears, eyes, mouth, body, legs, tail, fur and accessories. Click a slot and the cat turns to show that part best; pick a kind and it changes at once. Drag the cat to see it from any side. Each breed remembers its own shape, and one click brings the original back.
+The **Shape** tab lays out the parts like an equipment screen in a game: face, ears, eyes, mouth, body, legs, tail, fur and accessories. Click a slot and the pet turns to show that part best; pick a kind and it changes at once. Drag the pet to see it from any side. Each breed remembers its own shape, and one click brings the original back.
 
 ## Five art styles
 
-Every pet comes in five art styles: soft, anime, line art, comic and pixel art. Switch in **Settings… → Pet → Art style**; for cats it is in the **Shape** tab. With pixel art, the toys turn into little squares too.
+Every pet comes in five art styles: soft, anime, line art, comic and pixel art. Switch in **Settings… → Pet → Art style**; for cats and dogs it is in the **Shape** tab. With pixel art, the toys turn into little squares too.
 
 <img src="styles-en.png" alt="A Sphynx, a Ragdoll and a Border Collie in five art styles: soft, anime, line art, comic and pixel art" width="720">
 
@@ -145,7 +145,7 @@ On Sway, Hyprland and other Wayland desktops, the pet only sees the pointer whil
 
 ## Settings
 
-There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, breed, name, size and outline. Cats get an extra **Shape** tab for their parts, coat, eye colours and art style; other pets have the coat and art style in the **Pet** tab. The **Behaviour** tab sets how closely it follows the mouse, the style of pointer, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
+There is no main window. Click the pet's face in the menu bar (macOS) or in the system tray (Windows, Linux), then choose **Settings…**. The **Pet** tab has the species, breed, name, size and outline. Cats and dogs get an extra **Shape** tab for their parts, coat, eye colours and art style; other pets have the coat and art style in the **Pet** tab. The **Behaviour** tab sets how closely it follows the mouse, the style of pointer, its toys and its sounds. The **App** tab has the language, **Start with the computer** and the update button.
 
 The app speaks Vietnamese, English, Simplified Chinese, Japanese, Korean and Spanish. The first time you open it, it follows your system language.
 

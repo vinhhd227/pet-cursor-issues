@@ -66,21 +66,21 @@ Khi con vật làm con trỏ, chấm ở chân nó cũng đổi sang kiểu lase
 
 <img src="docs/demo-raccoon.gif" alt="Gấu mèo phơi bụng, vồ giấy vo viên rồi ngồi gặm bánh quy">
 
-## Hai mươi lăm giống để chọn
+## Ba mươi bốn giống để chọn
 
-Mười giống mèo, chín giống chó, ba giống lợn, cùng capybara, cánh cụt và gấu mèo. Nhiều giống có vài bộ lông, tổng cộng 55 con: riêng mèo có 37.
+Mười giống mèo, mười tám giống chó, ba giống lợn, cùng capybara, cánh cụt và gấu mèo. Nhiều giống có vài bộ lông, tổng cộng 94 con: mèo có 37, chó có 48.
 
-<img src="docs/pets.png" alt="Mười giống mèo, chín giống chó, ba giống lợn, capybara, cánh cụt và gấu mèo" width="720">
+<img src="docs/pets.png" alt="Mười giống mèo, mười tám giống chó, ba giống lợn, capybara, cánh cụt và gấu mèo" width="720">
 
-Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng thẻ tên hiện trên đầu khi nó đứng yên. Mèo còn chọn được màu riêng cho từng mắt.
+Con nào cũng đặt tên được. Bật **Hiện tên** thì thi thoảng thẻ tên hiện trên đầu khi nó đứng yên. Mèo và chó còn chọn được màu riêng cho từng mắt.
 
-## Tự ghép con mèo của bạn
+## Tự ghép con mèo, con chó của bạn
 
-Thẻ **Dáng** bày các bộ phận như màn trang bị trong game: mặt, tai, mắt, mồm, thân, chân, đuôi, lông và phụ kiện. Bấm một ô là con mèo xoay tới góc thấy rõ chỗ đó nhất, bấm kiểu nào nó đổi ngay. Kéo con mèo để xem mọi phía. Mỗi giống nhớ dáng riêng, đổi không ưng thì về lại dáng gốc.
+Thẻ **Dáng** bày các bộ phận như màn trang bị trong game: mặt, tai, mắt, mồm, thân, chân, đuôi, lông và phụ kiện. Bấm một ô là con vật xoay tới góc thấy rõ chỗ đó nhất, bấm kiểu nào nó đổi ngay. Kéo con vật để xem mọi phía. Mỗi giống nhớ dáng riêng, đổi không ưng thì về lại dáng gốc.
 
 ## Năm kiểu vẽ
 
-Con nào cũng có năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh và pixel. Đổi ở **Cài đặt… → Con vật → Kiểu vẽ**, riêng mèo thì ở thẻ **Dáng**. Chọn Pixel thì đồ chơi cũng thành ô vuông.
+Con nào cũng có năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh và pixel. Đổi ở **Cài đặt… → Con vật → Kiểu vẽ**, riêng mèo và chó thì ở thẻ **Dáng**. Chọn Pixel thì đồ chơi cũng thành ô vuông.
 
 <img src="docs/styles.png" alt="Mèo Ai Cập, Ragdoll và Border Collie ở năm kiểu vẽ: mềm mại, anime, nét viền, truyện tranh, pixel" width="720">
 
@@ -145,7 +145,7 @@ Trên Sway, Hyprland và các môi trường Wayland khác, con vật chỉ th�
 
 ## Cài đặt
 
-App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống (Windows, Linux), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, giống, tên, cỡ và màu viền. Mèo có thêm thẻ **Dáng** để đổi bộ phận, màu lông, màu mắt và kiểu vẽ; loài khác chọn bộ lông, kiểu vẽ ngay ở thẻ **Con vật**. Thẻ **Hành vi** để chỉnh mức bám theo chuột, kiểu con trỏ, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
+App không có cửa sổ chính. Bấm hình đầu con vật ở thanh menu (macOS) hoặc khay hệ thống (Windows, Linux), rồi chọn **Cài đặt…**. Thẻ **Con vật** để chọn loài, giống, tên, cỡ và màu viền. Mèo và chó có thêm thẻ **Dáng** để đổi bộ phận, màu lông, màu mắt và kiểu vẽ; loài khác chọn bộ lông, kiểu vẽ ngay ở thẻ **Con vật**. Thẻ **Hành vi** để chỉnh mức bám theo chuột, kiểu con trỏ, đồ chơi và âm thanh. Thẻ **Ứng dụng** có ngôn ngữ, **Mở cùng máy tính** và nút cập nhật.
 
 App có tiếng Việt, Anh, Trung (giản thể), Nhật, Hàn và Tây Ban Nha. Lần đầu mở, nó theo ngôn ngữ của máy.
 
